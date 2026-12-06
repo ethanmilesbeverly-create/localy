@@ -1,0 +1,67 @@
+# names-455-cincinnati-3b.txt — #455 Cincinnati story batch, part (iii-b): red links in Kenton and Campbell counties,
+# Kentucky — the Four Mile Creek German settlement, Newport, Dayton, Bellevue, Fort Thomas, Covington and Ludlow
+# (drafted 2026-12-06).
+# Every line: Name | locate | one sentence in our own words | source URL [| new]. Batch file — do NOT run alone; it joins
+# names-455-cincinnati-3a.txt and the later part (iii) files in part (iii)'s own Mac session (handoff §6 THE FAST RUNBOOK
+# (b)). Parts (i)–(ii) are LIVE; their 154 lines are not in this file and must not be re-run.
+#
+# SOURCE: the 102 rows part (iii-a) left owed (its header lists them by area). This part reads 16 into lines and settles
+# 17 more; 69 stay owed (listed at the end). Sources by web search and the chat's fetch tool; NRHP nominations through
+# composed NPGallery links (handoff FROM CINCINNATI (3)) — for these older Kentucky listings the SMALLER asset was the
+# nomination text and the larger the photo sheets — and the Kentucky Heritage Council's own nomination PDFs for the
+# 2020s listings. The Four Mile Creek farms come from ONE cover text, "German Settlement, Four Mile Creek Area Thematic
+# Resources" (NPGallery 64000220_text, FROM CLEVELAND (5)), which gives a story for only some of its properties.
+# Read 2026-12-06 (part (iii-a)'s read): 45 stored tiles, 987 pins (394 served), curatedIndexRows 2,820, 264 gems.
+# CHECKS: every number and capitalised name in each sentence appears in its saved source text, whole words — proven on
+#   this part with a planted 1937 (Hubbard's studio is 1938) and the substring misspelling "Reitma", both caught; every
+#   line inside the box and in a stored tile; no name repeated across parts (i)–(iii-b) or shared with a stored pin or
+#   gem; stored pins (served and hidden), graves, gems, the 154 committed lines and part (iii-a)'s 23 within 100 m, read
+#   at each line's own point. Wikipedia geosearch not read (throttled).
+# POINTS: every line at its NRHP list point (seconds precision for the 1970s–80s Kentucky listings; Photon finds none of
+#   these buildings by name).
+#
+# SETTLED HERE WITHOUT A LINE (17):
+#   CUT — served: CN483 Reitman House — OSM's *Reitman House* (osm_way958712591, history) is SERVED ~1 km east of the list
+#     point, near CN484's; the cover text's Nicholas Reitman inn is told there (FROM CLEVELAND (5): a same-named pin far
+#     from a list point is the served place, not a second one).
+#   CARRIED to the depth row — the 1983 cover text names them with no story of their own (or only a plan type): CN448
+#     Bishoff House, CN469 Heiert Farm, CN471 Hilbert Farm, CN474 Frederich Kremer House, CN475 Matthias Kremer House,
+#     CN476 Nicholas Kremer House, CN477 Leick House (a double-pile stone house), CN484 Reitman's St. Joseph House, CN487
+#     Roth Farm, CN496 Sauser Farm (a five-bay I plan), CN502 Tiemeyer House (a two-story brick I plan), CN505 Uebel House
+#     (stone service ells); and CN452 John Braun House (built ca. 1863 by John Braun, bush-hammered window enframements)
+#     and CN461 John Faha House (built c. 1865) — stories in hand, but both rows carry the SAME list point
+#     (39.004722, −84.353611) for houses on different roads; carry for a point.
+#   CARRIED for a source: CN421 Northern Bank of Kentucky and CN493 St. Vincent de Paul School — NPGallery's text assets
+#     read as unreadable scans.
+#
+# `| new` UP FRONT on 7 lines: Gubser-Schuchter Farm (a hidden OSM *Mincey Farm*, history, 15 m — possibly the same
+#   farmstead under its owner's name; seeded beside it, not as a curated row on it, because nothing ties the two
+#   names); Southgate-Parker-Maddux House (the *St. Paul's Episcopal Church* gem 75 m); Dayton City Hall (the hidden
+#   *Tharp Dayton Heritage Museum* 68 m); Harlan Hubbard Studio (the painter's article *Harlan Hubbard*); Charles
+#   Wiedemann House (*George Wiedemann Brewing Company*); U.S. Army Fort Thomas Mess Hall (*Fort Thomas* and the Army
+#   post's articles); Kenton County Library (the building is now Covington's Carnegie arts center — check the dry run's
+#   ↳ for a near-named article). The other 9 have nothing within 100 m.
+# EXPECT on a dry run of this file alone (a QA read, not the commit): 16 new-seed, 0 review. Any `review` is a stop.
+#
+# OWED TO PART (iii-c) AND ON (69 rows): the west side — CN075, CN083, CN092, CN107, CN111, CN113, CN114, CN126, CN131,
+#   CN152; Walnut Hills / Avondale / Hyde Park — CN174, CN179, CN215, CN216, CN221, CN225, CN231, CN266, CN271, CN274,
+#   CN276 (+ twin CN555), CN279, CN281; Hamilton County — CN304, CN306, CN314, CN332, CN335, CN336, CN351; Kenton County —
+#   CN398, CN401, CN402, CN403, CN404, CN406, CN415, CN416, CN417, CN418, CN424, CN426, CN428, CN429, CN435, CN442;
+#   Campbell County — CN458, CN466, CN467, CN482, CN486, CN495, CN497, CN507; Boone County — CN517, CN518, CN524, CN525;
+#   Local Landmarks with no point — CN532, CN534, CN538, CN545, CN547, CN548, CN552, CN553, CN554, CN559.
+Gubser-Schuchter Farm | @38.9836,-84.3631 | On this farm of the German Settlement in the Four Mile Creek area, where stone was the favored building material, a vaulted cellar was built underneath the smokehouse. | https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64000220_text | new
+Ort-Heeb Farm | @38.98,-84.3669 | Joseph Ort built this farm's side passage house around 1885, part of the German Settlement of the Four Mile Creek area, where stone was the favored building material. | https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64000220_text
+Andrew Ritter Farm | @38.9833,-84.3581 | Built by Andrew Ritter in the German Settlement of the Four Mile Creek area, this farm keeps a bank barn that is the only stone barn still standing in the Four Mile Creek area. | https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64000220_text
+Trutschell House | @39.0256,-84.35 | Like the John Faha House, this house in the German Settlement of the Four Mile Creek area is unique in using both the flat and arched lintel on the same bay. | https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64000220_text
+Harlan Hubbard Studio | @39.077,-84.4521 | Harlan Hubbard (1900-1988), the Kentucky painter and writer called the Henry David Thoreau of Kentucky, built this brick studio behind his Fort Thomas home in 1938, and here he painted, read, wrote, and dreamed. | https://npgallery.nps.gov/GetAsset/51cf8f9f-934c-40ff-b246-a6e230736f82 | new
+Southgate-Parker-Maddux House | @39.0933,-84.4964 | Erected about 1812-1821 for Richard Southgate and perhaps the oldest surviving house in the Covington-Newport area, this was the birthplace in 1860 of John Taliaferro Thompson, inventor of the Thompson submachine gun; the Knights of Columbus bought it in 1914. | https://npgallery.nps.gov/GetAsset/112dff64-95ff-478e-86a8-d19e1dc787fc | new
+Charles Wiedemann House | @39.0889,-84.4825 | Attributed to Samuel Hannaford & Sons and built ca. 1893-95 for Agnes Rohmann Wiedemann, widow of brewery founder George Wiedemann, Sr., this Newport mansion bears the name of their eldest son Charles, who took over the brewery in 1890. | https://npgallery.nps.gov/GetAsset/020ad2d2-b61c-4ad7-a9e9-a451a93cb710 | new
+U.S. Army Fort Thomas Mess Hall | @39.0681,-84.4444 | Built between 1888 and 1892, this mess hall served the Fort Thomas post, which for 53 years, from 1887 to 1940, was the headquarters for the Southern Division of the Army. | https://npgallery.nps.gov/GetAsset/10e77e92-6581-4428-af7a-38cb276d663e | new
+Hearne House | @39.0864,-84.5058 | Constructed in 1874 by its owner-builder Jonathan David Hearne, one of Covington's most noted citizens of the late nineteenth century, this house joins a Georgian model to Italianate details. | https://npgallery.nps.gov/GetAsset/a5122ee8-9b39-4ade-8f2f-725ec18b8b59
+Kenton County Library | @39.08,-84.5072 | Opened in 1903 with money Andrew Carnegie gave cities for public libraries, this Neo-classic building in the style of the French Renaissance Revival later faced demolition, until plans came to convert it into a Northern Kentucky Arts Center. | https://npgallery.nps.gov/GetAsset/0fffe871-5044-4f0e-951f-cc4d09eeabd8 | new
+Ludlow Lagoon Clubhouse | @39.0844,-84.5542 | Built about 1895, this clubhouse is the only remaining building from the Ludlow Lagoon Amusement Park, established in 1894 by J.J. Weaver and J.J. Noonan and closed down by 1920. | https://npgallery.nps.gov/GetAsset/a52890c1-9cc3-403e-88cf-84fd504553bf
+The Ludlow Theater | @39.0936,-84.5494 | Opened in 1946 by Henry Hilling, who also owned Ludlow's first theater, the Elm, this movie house was last listed as a theater in 1983, and Circus Mojo moved in during 2009. | https://npgallery.nps.gov/GetAsset/b1759754-08d3-44c5-949f-d4aab40f7e6b
+Foote-Fister Mansion | @39.1033,-84.4731 | Built for the Foote family around 1870 and later deeded to Gus J. Fister, this Second Empire frame residence of large scale is by far the most imposing nineteenth-century home in Bellevue. | https://npgallery.nps.gov/GetAsset/82673b8a-80c1-4352-94b0-f4cc88d90ae3
+Dayton City Hall | @39.1136,-84.4714 | Built circa 1880 by the Independent Order of Odd Fellows, this building housed the Chief of Police and the City Assessor's Office by 1886, in the years of Dayton's early governance. | https://heritage.ky.gov/Documents/KY_Campbell%20County_%20Dayton%20City%20Hall.pdf | new
+Highland Country Club | @39.0617,-84.4542 | Thomas 'Tom' Bendelow designed this golf course in 1915, completed that year with 9 holes; the clubhouse, designed by F. W. Pressler and Associates of Cincinnati, opened in 1969. | https://heritage.ky.gov/Documents/Campbell%20County_Highland%20Country%20Club_draft.pdf
+Terrace Gardens | @39.1082,-84.4683 | Built in 1860, this was the home of Dr. James Taylor, DDS (1809-1881), a founder of academic dental surgery, and later served as a nursery, dairy farm, hemp farm, and apartments. | https://heritage.ky.gov:443/historic-places/national-register/Documents/Campbell%20County,%20Terrace%20Gardens,%20Review%20Board.pdf
