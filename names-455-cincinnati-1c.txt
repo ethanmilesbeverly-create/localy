@@ -1,0 +1,77 @@
+# names-455-cincinnati-1c.txt — #455 Cincinnati story batch, part (i-c): the west and north side's "article in no tile"
+# seeds — Clifton, Corryville, Mount Auburn, Over-the-Rhine north, the West End, Price Hill, Northside, Winton Place,
+# Spring Grove Village and Wyoming (drafted 2026-12-06).
+# Every line: Name | locate | one sentence in our own words | source URL [| new]. Batch file — do NOT run alone; the whole
+# Cincinnati batch (names-455-cincinnati-1a.txt, -1b.txt, this file, later parts' names files and any
+# 455_hidden_curated*.sql) dry-runs and commits in one Mac session (handoff §6 THE FAST RUNBOOK (b), FROM SAN ANTONIO (16)).
+#
+# SOURCE: 455_sort_cincinnati.tsv (story-sort 2026.11.01b, prefix CN; on `main` at 26159ba). Part (i-c) = the sort's 35
+# "SEED — article in no tile (#539)" rows between 39.10 and 39.20 N and west of 84.505 W outside part (i-a)'s downtown
+# box, plus Wyoming's 8 (39.22 N). Part (i-d) holds Covington, Newport, Longworth Hall and Camp Springs.
+# Each line is named exactly as its article, at the article's own point (all 43 carry one, read with `colimit=max`),
+# written from the article (plain-text extract read 2026-12-06), and passed the mechanical checks (FROM SAN ANTONIO
+# (12), FROM LAS VEGAS (6), FROM SACRAMENTO (3)): every number and capitalised name in its source, matched as whole words
+# (FROM CLEVELAND (6) as amended) — proven on this part with a planted 1845 in the Findlay Market line (absent from its
+# source) and the substring misspellings "Schoenberg" and "Tinsle", all three caught; inside the box, and each line's
+# tile is a stored tile (782_-1690, 782_-1691, 783_-1690, 783_-1691, 784_-1689, 785_-1689, 785_-1690; read 2026-12-06);
+# no name repeated across 1a, 1b and 1c; stored pins (served and hidden, 974 across 45 stored tiles), live graves and
+# approved gems (110 in the ring) and the other lines of 1a–1c within 100 m, and Wikipedia articles within 90 m, read at
+# the LINE's own coordinate. No two lines sit within 30 m of each other. Live serve read 2026-12-06: curatedIndexRows
+# 2,658. No live grave sits within 100 m of any line (John Uri Lloyd's grave is in Florence, Kentucky).
+# CHANGED FROM THE SORT, BY READING:
+#   NO LINE — gone (FROM SACRAMENTO (5)): CN129 Police Station No. 5 (demolished despite its listing); CN134 Heinrich A.
+#     Rattermann House (destroyed — the site is an empty lot).
+#   CARRIED to part (ii) for a source (FROM SAN ANTONIO (13): metadata alone is not a story) — stub articles with listing
+#     metadata only: CN085 Cote Bonneville, CN095 Freund–Heintz House, CN100 Samuel Hannaford House (768 Derby Avenue —
+#     worth a source: the architect's own home), CN103 Hewson–Gutting House, CN105 Hulbert House and McAlpin Bridal
+#     Cottage, CN115 Melbourne Flats, CN151 Spring Grove Cemetery Chapel (the article names only its architects, Samuel
+#     Hannaford and Sons) and CN374 Charles Woodruff House (Wyoming).
+#   CN287 William Howard Taft National Historic Site (CHECK SUBJECT): the hidden OSM *Taft House* (osm_way59339960, 42 m,
+#     "A local museum.") FAILS #542 — its containing tile 782_-1690 does not store it (stored only in 782_-1691 and
+#     783_-1690) — so a curated row cannot un-hide it. The line takes the article's exact title at its point, as
+#     Cleveland's CV333 did; the names differ, so the seed's story row does not dress the hidden pin (FROM CLEVELAND (7)
+#     does not apply) and the client's dedupe sees one Taft pin. Flagged new; the served *Mount Auburn Historic District*
+#     (74 m) is the district.
+#   CN086 George B. Cox House (CHECK SUBJECT): the served *Charles B. Russell House* (wiki_12362673, 62 m) is a different
+#     house with its own article — a line, flagged new.
+#   CN076 Calvary Episcopal Church: the NRHP listing is the church's Sunday School; the line is the church's own story,
+#     from its article, at the article's point.
+# `| new` UP FRONT (DuPage (1), Bergen (2)) on the 12 lines with a stored pin, another line or another article within
+#   reach — Clifton Avenue's served *William Resor House* and *Probasco Fountain*, the Russell House, the hidden Rawson
+#   Woods and Classen Park pins, the Taft pins, the Melbourne Flats and Cincinnati Shakespeare Company articles, and
+#   Wyoming's two pairs (Pollock/Tangeman 96 m, Baldwin/Retszch 66 m). The other 21 have nothing within reach and take
+#   their article's name (FROM PITTSBURGH (4)).
+# EXPECT on the Mac dry run: 33 new-seed. Any `review` is a stop: read it before --commit.
+George Balch House | @39.15111111,-84.51777778 | Built for railroad executive George Balch, who moved to Clifton in 1892, this Queen Anne house was one of the last Samuel Hannaford designed in the area before he retired in 1897. | https://en.wikipedia.org/wiki/George_Balch_House | new
+Cedric G. and Patricia Neils Boulter House | @39.15186111,-84.52302778 | Frank Lloyd Wright kept a promise to Patricia Neils by designing this Usonian house for her and Cedric Boulter, both classics professors at the University of Cincinnati; it was completed in 1956. | https://en.wikipedia.org/wiki/Cedric_G._and_Patricia_Neils_Boulter_House | new
+Calvary Episcopal Church (Cincinnati) | @39.15222222,-84.51752222 | Completed in 1867 for a parish whose first services were held in 1844, this Gothic Revival church on Clifton Avenue has a tower and bell given by Henry Probasco and his wife in memory of their brother, Tyler Davidson. | https://en.wikipedia.org/wiki/Calvary_Episcopal_Church_(Cincinnati) | new
+George B. Cox House | @39.1425,-84.515 | Built in 1894 to designs by Samuel Hannaford, this sandstone house was the home of George B. Cox, who started work at age eight, joined City Council at twenty-four and became Cincinnati's political boss. | https://en.wikipedia.org/wiki/George_B._Cox_House | new
+Findlay Market | @39.11527778,-84.51916667 | Founded in 1852 on land given by the estate of General James Findlay, Ohio's oldest continuously operated public market is the last of the nine that once served Cincinnati, and its tower holds the bell of the city's first market house. | https://en.wikipedia.org/wiki/Findlay_Market
+Moses Goldsmith Building | @39.14555556,-84.52138889 | Built in 1900 by notions dealer Moses Goldsmith as a rental property, this brick house with a large loggia is a fine example of Renaissance Revival architecture in Clifton. | https://en.wikipedia.org/wiki/Moses_Goldsmith_Building
+Sir Alfred T. Goshorn House | @39.14680556,-84.51833333 | This stone house was the home of Alfred T. Goshorn, white lead manufacturer, president of the Cincinnati Red Stockings and director-general of the Centennial Exposition of 1876. | https://en.wikipedia.org/wiki/Sir_Alfred_T._Goshorn_House
+Joseph A. Hemann House | @39.12722222,-84.51416667 | Built in 1870 at West McMillan and Hollister by Joseph A. Hemann, who founded the Cincinnati Volksfreund in 1850, this house was his home for about ten years. | https://en.wikipedia.org/wiki/Joseph_A._Hemann_House | new
+George Hummel House | @39.145,-84.52361111 | Built in 1892 to designs by Samuel Hannaford, George Hummel's limestone house mixes styles, with a corner turret, a two-story porch and courses of small and large stone blocks. | https://en.wikipedia.org/wiki/George_Hummel_House
+John Uri Lloyd House | @39.15672222,-84.51775833 | Pharmacist John Uri Lloyd, a leader of the eclectic medicine movement and co-founder of Lloyd Brothers, Pharmacists, bought this house in 1909 from coal magnate Solomon P. Kineon. | https://en.wikipedia.org/wiki/John_Uri_Lloyd_House
+Morrison House (Cincinnati, Ohio) | @39.14847222,-84.52861111 | One of the area's first houses by Samuel Hannaford, this brick house was home to Thomas Morrison, who became owner of the pork packer Morrison and Cardukes in 1897 and married a daughter of Procter & Gamble co-founder William Procter. | https://en.wikipedia.org/wiki/Morrison_House_(Cincinnati,_Ohio)
+Police Station No. 3 (Cincinnati) | @39.10989722,-84.563175 | Opened on December 31, 1908 at 3201 Warsaw Avenue, this station and patrol house held 40 patrolmen, a patrol wagon and 16 horses for mounted patrol, and Cincinnati Police Traffic Units still use it. | https://en.wikipedia.org/wiki/Police_Station_No._3_(Cincinnati)
+Police Station No. 7 (Cincinnati) | @39.12804167,-84.52536111 | Built as Patrol 8 at McMillan and Ravine, this patrol house sat at the top of the hill so the horses didn't have to haul the patrol wagons up the steep slope. | https://en.wikipedia.org/wiki/Police_Station_No._7_(Cincinnati)
+Henry Probasco House | @39.15756667,-84.52356667 | Built from 1859 to 1866 at a cost of $500,000 for Henry Probasco, who gave the city the Tyler Davidson Fountain, "Oakwood" was William Tinsley's only Romanesque design. | https://en.wikipedia.org/wiki/Henry_Probasco_House
+Rawson House | @39.15222222,-84.51944444 | Erected around 1870 for Jacob Lloyd Wayne and later the home of meat packer and banker Joseph Rawson, this brick house on Clifton Avenue is a fine example of the Italian Villa style. | https://en.wikipedia.org/wiki/Rawson_House
+Sacred Heart Academy (Cincinnati, Ohio) | @39.15305556,-84.52722222 | Built in 1868 for William C. Neff, who wanted a home patterned after the English Kenilworth Castle, this early Samuel Hannaford house held a Catholic school for most of its history. | https://en.wikipedia.org/wiki/Sacred_Heart_Academy_(Cincinnati,_Ohio)
+St. Francis Hospital (Cincinnati, Ohio) | @39.12605278,-84.55917778 | Opened in 1889 by the Poor Sisters of St. Francis as St. Francis Hospital for Incurables on the old St. Peter's Cemetery, it was at first the only hospital west of the Alleghenies able to treat cancer, and it closed in 1981. | https://en.wikipedia.org/wiki/St._Francis_Hospital_(Cincinnati,_Ohio)
+St. George's Catholic Church (Cincinnati, Ohio) | @39.12804444,-84.51230278 | Opened in 1873 to designs by Samuel Hannaford, this red brick Romanesque Revival church near the University of Cincinnati closed in 1993, lost its two wooden spires to fire on February 1, 2008, and was bought by Crossroads Church in 2015. | https://en.wikipedia.org/wiki/St._George's_Catholic_Church_(Cincinnati,_Ohio) | new
+Scarlet Oaks | @39.15694444,-84.52555556 | Built in 1867 to designs by James Keys Wilson for iron manufacturer George K. Schoenberger, one of the "Seven Barons of Clifton", this was Cincinnati's largest house when it was finished. | https://en.wikipedia.org/wiki/Scarlet_Oaks
+Winton Place Methodist Episcopal Church | @39.17333333,-84.51638889 | Samuel Hannaford, a leading member of this congregation, designed its new church in 1884 for a group founded in 1856. | https://en.wikipedia.org/wiki/Winton_Place_Methodist_Episcopal_Church
+Jacob D. Cox House | @39.12194444,-84.50527778 | Built in 1880 on Gilman Avenue, this Italianate house was the home from 1883 to 1897 of Jacob Dolson Cox, Secretary of the Interior under Grant and later president of the University of Cincinnati. | https://en.wikipedia.org/wiki/Jacob_D._Cox_House
+S. C. Mayer House | @39.11305556,-84.51222222 | Built in 1889 to designs by Samuel Hannaford, this Second Empire house in Over-the-Rhine is faced in sandstone and raised high above the street on a cast iron stairway. | https://en.wikipedia.org/wiki/S._C._Mayer_House | new
+Henry Powell House | @39.12222222,-84.50875 | Built in 1858 as a Greek Revival house for Henry Powell, son of the founder of Powell Valve and Brassworks Company, it was rebuilt in 1882 by Samuel Hannaford with a mansard roof and a wooden porch. | https://en.wikipedia.org/wiki/Henry_Powell_House
+Bernard Ratterman House | @39.11194444,-84.50888889 | Completed in 1865 for Bernard Ratterman by an unknown architect, this brick house is one of Over-the-Rhine's best examples of Italianate architecture, down to rare details such as crafted acorns. | https://en.wikipedia.org/wiki/Bernard_Ratterman_House
+William Howard Taft National Historic Site | @39.11972222,-84.50861111 | Built around 1845 on Auburn Avenue, this Greek Revival house was the birthplace and childhood home of William Howard Taft, the 27th president and 10th chief justice of the United States. | https://en.wikipedia.org/wiki/William_Howard_Taft_National_Historic_Site | new
+Gorham A. Worth House | @39.12361111,-84.50638889 | Built in 1819 by Gorham A. Worth, cashier of the Cincinnati branch of the Bank of the United States, this frame house atop a hill, built in a version of the Federal style, has an entrance much like that of the Baum-Taft House. | https://en.wikipedia.org/wiki/Gorham_A._Worth_House
+John C. Pollock House | @39.22861111,-84.47611111 | Erected in the 1870s for a prosperous businessman, this one-story weatherboarded house is one of the area's best Italianate cottages, with a delicate balustrade and chamfered pillars on its porch. | https://en.wikipedia.org/wiki/John_C._Pollock_House | new
+Luethstrom–Hurin House | @39.22833333,-84.47361111 | Built in 1865 as a simple Italianate house and later home to two businessmen in the grain and flour trade, it gained its Second Empire tower and dormered roof in 1885. | https://en.wikipedia.org/wiki/Luethstrom%E2%80%93Hurin_House
+John Tangeman House | @39.22777778,-84.47583333 | Wyoming's best Italianate house, this brick home of a prosperous factory owner gives a clear picture of pre-Civil War Wyoming, with chamfered pillars and latticework arches on its porch. | https://en.wikipedia.org/wiki/John_Tangeman_House | new
+Riddle–Friend House | @39.2275,-84.47277778 | Standing on land first owned by John Riddle, a military leader in the region around the time of the Treaty of Greenville, who gave much of it in 1836 to his son Isaac, one of Wyoming's founders, this brick house is a rare survivor of Wyoming's earliest years. | https://en.wikipedia.org/wiki/Riddle%E2%80%93Friend_House
+Elmer Hess House | @39.22388889,-84.47361111 | Built in the late nineteenth century for a Cincinnati industrialist, this frame house mixes Queen Anne and Colonial Revival details, with a veranda-style porch on Ionic columns. | https://en.wikipedia.org/wiki/Elmer_Hess_House
+Joseph W. Baldwin House | @39.22166667,-84.47361111 | Built for Joseph Baldwin, an executive with the nail and iron maker C.R. Talbot, this weatherboarded house has a three-story tower with a pyramid roof and an iron finial rising above its porch. | https://en.wikipedia.org/wiki/Joseph_W._Baldwin_House | new
+W.C. Retszch House | @39.22111111,-84.47333333 | Built in 1907 for W.C. Retszch, president of the National Label Company, this mainly Neoclassical house has a massive wrap-around porch with Ionic columns. | https://en.wikipedia.org/wiki/W.C._Retszch_House | new
