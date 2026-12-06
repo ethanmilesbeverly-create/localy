@@ -1,0 +1,82 @@
+# names-455-cincinnati-1b.txt — #455 Cincinnati story batch, part (i-b): the east side's "article in no tile" seeds —
+# Mount Adams, Walnut Hills, East Walnut Hills, Eden Park, Evanston, Hyde Park, Columbia-Tusculum and the East End
+# (drafted 2026-12-06).
+# Every line: Name | locate | one sentence in our own words | source URL [| new]. Batch file — do NOT run alone; the whole
+# Cincinnati batch (names-455-cincinnati-1a.txt, this file, later parts' names files and any 455_hidden_curated*.sql)
+# dry-runs and commits in one Mac session (handoff §6 THE FAST RUNBOOK (b), FROM SAN ANTONIO (16)).
+#
+# SOURCE: 455_sort_cincinnati.tsv (story-sort 2026.11.01b, prefix CN; on `main` at 26159ba). Part (i-b) = the sort's 47
+# "SEED — article in no tile (#539)" rows between 39.10 and 39.20 N and east of 84.505 W, outside part (i-a)'s downtown
+# box. Part (i-c) holds the west and north (Clifton, Northside, Spring Grove, the West End, Price Hill) and Wyoming;
+# (i-d) Covington, Newport and the outliers.
+# Each line is named exactly as its article, at the article's own point (all 46 articles carry one — read with
+# `colimit=max`; part (i-a)'s first read missed some at the API's default of 10 a call, which changed no line there),
+# written from the article (plain-text extract read 2026-12-06), and passed the mechanical checks (FROM SAN ANTONIO
+# (12), FROM LAS VEGAS (6), FROM SACRAMENTO (3)): every number and capitalised name in its source, matched as whole words
+# (FROM CLEVELAND (6) as amended) — proven on this part with a planted 1910 in the Withrow line (absent from its source)
+# and the substring misspellings "Marth" and "Steinkam", all three caught; inside the box, and each line's tile is a
+# stored tile (782_-1689, 782_-1690, 783_-1689, 783_-1690; read 2026-12-06); no name repeated across 1a and 1b; stored
+# pins (served and hidden, 974 across 45 stored tiles), live graves and approved gems (110 in the ring) and the other
+# lines of 1a and 1b within 100 m, and Wikipedia articles within 90 m, read at the LINE's own coordinate. No two lines
+# sit within 30 m of each other. Live serve read 2026-12-06: curatedIndexRows 2,658.
+# CHANGED FROM THE SORT, BY READING:
+#   CUT — served (FROM LAS VEGAS (6)): CN246 Mecklenburg's Garden — served as *Mecklenburg Gardens* (osm_way69689348,
+#     41 m), the sort's own CHECK SUBJECT flag.
+#   ONE LINE FOR TWO LIST ROWS: CN218/CN539 Holy Cross Monastery and Church (the NRHP and local-landmark lists).
+#   CARRIED to part (ii) for a source (FROM SAN ANTONIO (13): metadata alone is not a story): CN259 Peters–Kupferschmid
+#     House, CN262 Ben Pitman House, CN205 Madam Fredin's Eden Park School and Neighboring Row House and CN344
+#     Nurre-Royston House (St. Bernard) — stub articles with listing metadata only; CN197 Edgecliff (NRHP 80003050, 2220
+#     Victory Parkway) — the sort took *Edgecliff College*, an article about the defunct college that never describes
+#     the listed building (FROM SAN ANTONIO (8)'s subject trap).
+#   KEPT, READ FOR WHAT STANDS (FROM SACRAMENTO (5)): CN292 Walnut Hills United Presbyterian Church — the church was
+#     largely demolished in 2003 and its tower saved; the line is written for the tower. CN273 Rookwood Pottery Company
+#     — the article is the company; the line is written for its 1891–1892 Mount Adams building, the NRHP listing.
+#     CN209 Gilbert Row (CHECK SUBJECT): the served *Gilbert-Sinton Historic District* (58 m) is
+#     the district, not the row — a line, flagged new.
+# `| new` UP FRONT (DuPage (1), Bergen (2)) on the 14 lines with a stored pin, another line or another article within
+#   reach — the Alexandra and the Presbyterian tower (59 m), the Manse Hotel and the Burroughs House (48 m), the Decker
+#   Rowhouse and the Norwell Residence (93 m), hidden playground and overlook pins at Bauer, Wallace and St. Rose, the
+#   neighbourhood and school-board articles at Moormann and Stone, and Time Hill, whose company article (*Gruen Watch
+#   Company*) sits 60 m from the Beau Brummell Building. The other 26 have nothing within reach and take their article's
+#   name (FROM PITTSBURGH (4)).
+# EXPECT on the Mac dry run: 40 new-seed. Any `review` is a stop: read it before --commit.
+The Alexandra (Cincinnati, Ohio) | @39.12722222,-84.48916667 | Built in 1904 on Gilbert Avenue for Thomas J. Emery's Sons, the Alexandra was Cincinnati's first large apartment building in a hillside neighborhood and the largest apartment building anywhere in the city, with fifty-four apartments. | https://en.wikipedia.org/wiki/The_Alexandra_(Cincinnati,_Ohio) | new
+John S. Baker House | @39.12916667,-84.46777778 | Built in 1854 to designs by James Keys Wilson for his uncle John S. Baker, this brick house atop a river bluff, with its tower and battlements, is the most distinctively Gothic Revival large brick house in the Cincinnati area. | https://en.wikipedia.org/wiki/John_S._Baker_House
+Bauer Apartments | @39.13194444,-84.46222222 | Built in 1885 on Madison Road and owned until 1947 by the family of greengrocer Ulrick Bauer, this brick building is an exceptionally well-preserved example of the Queen Anne style, inside and out. | https://en.wikipedia.org/wiki/Bauer_Apartments | new
+C. H. Burroughs House | @39.13111111,-84.4875 | Built in 1888 for C.H. Burroughs on land once owned by the Lane Theological Seminary, this house by Samuel Hannaford has since been converted into a social club. | https://en.wikipedia.org/wiki/C._H._Burroughs_House | new
+Cincinnati Tennis Club | @39.13416667,-84.46944444 | Founded in 1880, just five years after tennis was introduced in America, this is one of the oldest active tennis clubs in the United States. | https://en.wikipedia.org/wiki/Cincinnati_Tennis_Club
+Coca-Cola Bottling Plant (Cincinnati, Ohio) | @39.14611111,-84.47722222 | Completed in 1938 to designs by John H. Deekin in Indiana Limestone and glass block, this Streamline Moderne bottling plant was bought by Xavier University around 2001 and became its Alumni Center. | https://en.wikipedia.org/wiki/Coca-Cola_Bottling_Plant_(Cincinnati,_Ohio)
+Cummins School | @39.12777778,-84.49083333 | Built in 1871 to designs by Samuel Hannaford and laid out like a double letter "E" so every classroom got more window space, this Walnut Hills school became a model for other city school buildings. | https://en.wikipedia.org/wiki/Cummins_School
+Stephen Decker Rowhouse | @39.11555556,-84.43333333 | Built in 1889 on land that was once part of Nicholas Longworth's vineyards, this two-story frame rowhouse on Tusculum Avenue is eighteen bays long, with spindled porch roofs and Gothic Revival panelling. | https://en.wikipedia.org/wiki/Stephen_Decker_Rowhouse | new
+A. M. Detmer House | @39.13083333,-84.48 | Built in 1885 for merchant tailor Amadeus M. Detmer of Warburg and Company, this eclectic brick house was designed by Samuel Hannaford near the end of his independent practice. | https://en.wikipedia.org/wiki/A._M._Detmer_House
+East Walnut Hills Firehouse | @39.13,-84.47444444 | Built in 1886, this firehouse housed Fire Company No. 23 and Ladder Company No. 9. | https://en.wikipedia.org/wiki/East_Walnut_Hills_Firehouse
+Eckert Building | @39.12722222,-84.47833333 | Built as an investment property for Valentine Eckert, who ran a notions business with his brother Joseph, this red brick Queen Anne building is the only example of its kind on the east side of Cincinnati. | https://en.wikipedia.org/wiki/Eckert_Building
+Eden Park Station No. 7 | @39.11305556,-84.49111111 | Begun in 1889 to designs by Samuel Hannaford, this pumping station took five years to finish and lifted 16 million US gallons of Ohio River water into the Eden Park Standpipe, but ran as designed for only a few years. | https://en.wikipedia.org/wiki/Eden_Park_Station_No._7
+First Unitarian Church (Cincinnati, Ohio) | @39.13194444,-84.49805556 | Erected in 1889 on Reading Road after its members moved north from downtown, this church of a congregation whose first church was dedicated in 1830 counted many of the Taft family, including President William Howard Taft, among its worshippers. | https://en.wikipedia.org/wiki/First_Unitarian_Church_(Cincinnati,_Ohio)
+First Universalist Church (Cincinnati, Ohio) | @39.12783056,-84.49820833 | This church on Essex Place, once home to City Temple—First Universalist Church, has stained glass windows dedicated to early Cincinnatians such as the poets Alice Cary and Phoebe Cary. | https://en.wikipedia.org/wiki/First_Universalist_Church_(Cincinnati,_Ohio)
+Ford Motor Company Cincinnati Plant | @39.13268889,-84.49361389 | This former Ford Motor Company manufacturing plant was turned into office space in 2002 and is now owned by Cincinnati Children's. | https://en.wikipedia.org/wiki/Ford_Motor_Company_Cincinnati_Plant
+Stephen A. Gerrard Mansion | @39.16111111,-84.48527778 | Built in 1915 for Stephen Gerrard, a former street peddler who became the "Cantaloupe King" by shipping Colorado melons nationwide in refrigerated rail cars, this Tudor Revival mansion stands in gaslit North Avondale. | https://en.wikipedia.org/wiki/Stephen_A._Gerrard_Mansion
+Gilbert Row | @39.12,-84.49416667 | Built in 1889 by Thomas Emery's Sons to designs by the Steinkamp Brothers, these six small rowhouses and a cast iron-fronted store, now often called Emery Row, became a model for the firm's later Walnut Hills buildings. | https://en.wikipedia.org/wiki/Gilbert_Row | new
+Time Hill | @39.12583333,-84.50166667 | Completed in 1916 as the offices of the Gruen Watch Company, this half-timbered building above McMillan Street held rooms where watchmakers worked under high beamed ceilings, and its lobby has a fireplace of Rookwood tile. | https://en.wikipedia.org/wiki/Time_Hill | new
+George Hoadley Jr. House | @39.12805556,-84.45277778 | Built in 1900 to designs by Elzner and Anderson for lawyer George Hoadley Jr., son of Ohio governor George Hoadly, this is one of just two concrete houses by the firm that show the material on the outside. | https://en.wikipedia.org/wiki/George_Hoadley_Jr._House
+Holy Cross Monastery and Church | @39.10743056,-84.49851111 | From 1873 to 1977 the Passionists ran a monastery atop Mt. Adams on the site of the old Mitchel Observatory; closed in 1977, it is now a property management company's headquarters and an event space. | https://en.wikipedia.org/wiki/Holy_Cross_Monastery_and_Church
+Ida Street Viaduct | @39.10886111,-84.49919444 | Built in 1931 in the Art Deco style, this reinforced concrete bridge in Mount Adams replaced a wooden trestle that carried Cincinnati streetcars. | https://en.wikipedia.org/wiki/Ida_Street_Viaduct
+Immaculata Church | @39.1076,-84.49661389 | Archbishop John Baptist Purcell vowed during a storm at sea to build a church on the city's highest point if he survived, and this limestone church for Mt. Adams's German congregation went up in 1859. | https://en.wikipedia.org/wiki/Immaculata_Church
+Lillybanks | @39.12777778,-84.44972222 | Built in 1926 to designs by John Scudder Adkins, this hilltop Tudor Revival stone house behind walls was the home of Philip and Bessie Swing, both from leading legal families of Batavia. | https://en.wikipedia.org/wiki/Lillybanks
+Frederick Lunkenheimer House | @39.11861111,-84.48833333 | Built in 1883, this brick house with an elaborate belvedere was the home of Frederick Lunkenheimer, whose Lunkenheimer Valve Company won a worldwide reputation for its steam valves. | https://en.wikipedia.org/wiki/Frederick_Lunkenheimer_House
+Manse Hotel | @39.1313,-84.487 | Bought in 1931 by Horace Sudduth, this Walnut Hills hotel welcomed African American guests, celebrities and civil rights meetings when downtown hotels were segregated, and was listed in The Negro Motorist Green Book from the 1940s through the 1960s. | https://en.wikipedia.org/wiki/Manse_Hotel | new
+Mills' Row | @39.12017222,-84.48681389 | Thought to be designed and built by Joseph Mills on Lot Number 1 of his subdivision, this brick row house on Park Avenue, with mansard roofs and an off-center tower, is a rare Cincinnati example of Second Empire multi-family housing. | https://en.wikipedia.org/wiki/Mills'_Row
+Bernard H. Moormann House | @39.12527778,-84.47722222 | Built in 1860 for dry goods merchant Bernard Moormann, this two-and-a-half-story Italianate brick house is one of the most significant buildings in East Walnut Hills. | https://en.wikipedia.org/wiki/Bernard_H._Moormann_House | new
+Mount Adams Public School | @39.1086,-84.4979 | From 1973 to 1975 this school was the first home of the School for Creative and Performing Arts. | https://en.wikipedia.org/wiki/Mount_Adams_Public_School
+Norwell Residence | @39.11472222,-84.43333333 | Built in 1890, this Victorian frame house, shaped like the letter "L", in Columbia-Tusculum is known for its two stacked porches, both trimmed with braces and spindles. | https://en.wikipedia.org/wiki/Norwell_Residence | new
+Park Flats | @39.12555556,-84.48611111 | Built in 1904 by Charles Mayer, who left the insurance business for real estate, this four-story brick building mixes Neoclassical details with features of the new Chicago School. | https://en.wikipedia.org/wiki/Park_Flats
+Pilgrim Presbyterian Church | @39.11,-84.49888889 | Built in 1886 by Mount Adams architect and builder Charles E. Iliff, this Gothic Revival brick church near the Ida Street Viaduct was the first Protestant church of any denomination founded in Mount Adams. | https://en.wikipedia.org/wiki/Pilgrim_Presbyterian_Church
+Police Station No. 6 (Cincinnati) | @39.11719722,-84.43928333 | Designed by Samuel Hannaford & Sons and completed in 1896, this former Cincinnati Police Department patrol station has housed Jeff Ruby's Precinct steakhouse since 1981. | https://en.wikipedia.org/wiki/Police_Station_No._6_(Cincinnati)
+Procter and Collier–Beau Brummell Building | @39.12694444,-84.5 | Built in 1921 to designs by Elzner & Anderson for the Procter and Collier advertising agency, this Tudor Revival building was a Beau Brummell necktie factory from 1936 until the company closed in 1982. | https://en.wikipedia.org/wiki/Procter_and_Collier%E2%80%93Beau_Brummell_Building | new
+Ransley Apartment Building | @39.12555556,-84.48777778 | Built in the 1890s for S.C. and L.A. Ransley, who owned three confectionery stores, this apartment building at Kemper Lane and McMillan Street was designed by Samuel Hannaford. | https://en.wikipedia.org/wiki/Ransley_Apartment_Building
+Rookwood Pottery Company | @39.10722222,-84.50083333 | Rookwood's second pottery, built here atop Mount Adams in 1891–1892 by H. Neill Wilson, drew almost 5,000 visitors a year in the prosperous 1920s, when about 200 workers made art pottery and tiles. | https://en.wikipedia.org/wiki/Rookwood_Pottery_Company
+St. Rose Church (Cincinnati, Ohio) | @39.12388889,-84.46166667 | Dedicated on May 21, 1869 for a mostly German congregation, this brick church beside the Ohio River has a steeple over 190 feet high and a high water mark painted on its rear wall from the floods it has endured. | https://en.wikipedia.org/wiki/St._Rose_Church_(Cincinnati,_Ohio) | new
+Captain Stone House | @39.13083333,-84.50138889 | Built in 1890 to designs by Samuel Hannaford and Sons for George N. Stone and his wife Martha E. Stone, a survivor of the sinking of the Titanic, this Romanesque Revival house now hosts Alcoholics Anonymous meetings. | https://en.wikipedia.org/wiki/Captain_Stone_House | new
+Charlton Wallace House | @39.12694444,-84.47666667 | Built in 1840 for French-born Catholic monks, who brought its wrought iron up the Mississippi River from New Orleans, this is the oldest house in East Walnut Hills and became the rectory of St. Francis de Sales Church in 1849. | https://en.wikipedia.org/wiki/Charlton_Wallace_House | new
+Walnut Hills United Presbyterian Church | @39.12763889,-84.48958333 | Only this tower survives of Samuel Hannaford's Gothic Revival church; when the rest was largely demolished in 2003, preservationists paid $160,000 to buy the tower and save it. | https://en.wikipedia.org/wiki/Walnut_Hills_United_Presbyterian_Church | new
+Withrow High School | @39.14083333,-84.4525 | Opened in 1919 as East Side High School, Withrow is known for its arching entry bridge and 114-foot clock tower on a 27-acre campus. | https://en.wikipedia.org/wiki/Withrow_High_School
