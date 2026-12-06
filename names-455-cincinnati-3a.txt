@@ -1,0 +1,101 @@
+# names-455-cincinnati-3a.txt — #455 Cincinnati story batch, part (iii-a): the first red links — downtown, the West End,
+# Walnut Hills / Avondale, and single rows in Clifton Heights, Cheviot, Madeira and Covington (drafted 2026-12-06).
+# Every line: Name | locate | one sentence in our own words | source URL [| new]. Batch file — do NOT run alone; it joins
+# names-455-all.txt's 154 committed lines only in part (iii)'s own Mac session, after the rest of part (iii) is drafted
+# (handoff §6 THE FAST RUNBOOK (b)). Parts (i)–(ii) are LIVE; their 154 lines are not in this file and must not be re-run.
+#
+# SOURCE: 455_sort_cincinnati.tsv (story-sort 2026.11.01b, prefix CN; `main` at c202141). Part (ii) resolved every
+# "SEED — unmapped" and "NO LINE — no coordinate" title through Wikipedia: 159 rows had no article. Minus the rows parts
+# (i)–(ii) settled, 157 rows remain for part (iii) (138 unmapped, 19 no-coordinate + the 23 Local Landmark rows with no
+# point). This part reads 23 of them into lines and settles 32 more; the rest are listed below for part (iii-b) onward.
+# Sources by web search + the chat's fetch tool (FROM CINCINNATI (2)): Wikipedia throttles the sandbox (429) and HMdb is
+# behind Cloudflare. NPGallery nominations (`npgallery.nps.gov/AssetDetail/NRIS/<ref>` → `GetAsset/<id>`) open through the
+# fetch tool even when composed, which made the eastern Cincinnati apartment rows (the "Apartment Buildings in Ohio Urban
+# Centers, 1870-1970" MPS — each with its OWN nomination, not one cover text) one fetch each. Quoted source text for every
+# line is saved beside this file's draft and was checked mechanically (below).
+# Read 2026-12-06: a fresh stored places:v34 read of all 45 stored tiles (42 box + ring, 987 pins, 394 served), a live
+# serve of the same (all cache hits, curatedIndexRows 2,820 = part (ii)'s 2,658 + 154 + 8) and the 264 approved gems in
+# the ring (110 + part (i)–(ii)'s 154 seeds).
+# CHECKS: every number and capitalised name in each sentence appears in its source text, whole words (FROM CLEVELAND (6)
+#   as amended) — proven on this part with a planted 1927 (absent from the Regal source) and the substring misspelling
+#   "Dutten" (inside "Duttenhofer"), both caught; every line inside the box and in a stored tile; no name repeated across
+#   parts (i)–(iii-a) and none named as a stored pin or gem; stored pins (served and hidden), graves, gems and every
+#   committed line within 100 m, read at the LINE's own point. Wikipedia geosearch NOT read (throttled) — the 100 m pin read
+#   covers every served article pin, and each line not named as an article is flagged `new` where anything stands near.
+# POINTS: OSM's own building through Photon where it has one — Traction Company Building (W46130290), Provident Building
+#   (W46130008), The Baldwin (W46695747, 655 Eden Park Dr.), The Verona (W73812172, 2356 Park Ave.), Redden Meats in the
+#   Madeira depot (W334274105, 7701 Railroad Ave.), Cheviot Memorial Fieldhouse (W201383211); every other line at its
+#   NRHP list point (Photon has no house numbers on these blocks).
+#
+# SETTLED HERE WITHOUT A LINE (32):
+#   TWINS — Local Landmark rows that are a line here: CN531 Baldwin Piano Building (= CN169), CN533 Brunswick Balke
+#     Collender Building (= CN004), CN540 House of Adam (= CN005: the nomination's "House of Adam Men's Wear"), CN551
+#     Provident Bank Building (= CN048), CN557 Traction Building (= the line Traction Company Building, 432 Walnut St.),
+#     CN560 Windsor School (= CN295).
+#   TOLD ALREADY: CN378 Battery Bates and Battery Coombs (part (ii)'s curated row *Battery Bates* dresses the hidden pin);
+#     CN289 United Colored American Cemetery — CUT, served: it is the article *United American Cemetery* (founded 1844 by
+#     the United Colored American Association), SERVED 8 m from the article's point; the list point sat ~100 m off, so the
+#     sort's 150 m read at the list point missed nothing but the line's own point caught it (FROM SACRAMENTO (3)).
+#   NOT A PLACE: CN301–CN303 (the Cincinnati index's links to its three sub-lists, parsed as rows).
+#   NO LINE — address restricted (NRHP withholds the location of archaeological sites): CN511 Archaeological Site 15 BE 36,
+#     CN512 Bedinger Site, CN514 Crisler-Crisler Mounds Site, CN519 M. B. Green Site, CN521 Maplewood, CN522 Reeves Mound,
+#     CN523 Rogers Site.
+#   NO LINE — delisted, no coordinate (removed from the Register; nothing to place): CN064 Albee Theatre (demolished 1977,
+#     WCPO "From the Vault"), CN162 William Salway House, CN163 Sayler House, CN443 Champion Ice Manufacturing and Cold
+#     Storage Company, CN510 Thomas and Mary Jones House, CN530 Pinkham Farm (near Bantam, Clermont County — outside the
+#     box as well).
+#   CARRIED for a source or a point, searched once (FROM SAN ANTONIO (13)): CN002 Atlas National Bank Building (only "the
+#     original home of Atlas Bank" and its 2025 listing — no date or architect in reach); CN096 German Evangelical
+#     Protestant Cemetery Chapel (nomination not digitized; its list point is the served *Vine Street Hill Cemetery* pin's,
+#     0 m — place it in the cemetery once a source gives the chapel's spot); CN167 The Ambassador and CN228 The Kinsey
+#     (NPGallery holds only the 22 KB cover sheet / a 33 MB file the fetcher refused — CN541 Kinsey Apartment Building is
+#     the Kinsey's Local Landmark twin); CN368 United States Playing Card Company Complex (seven buildings demolished; the
+#     1920 clock tower, smokestack and two buildings kept for Factory 52 — needs the tower's own point); CN455 Campbell
+#     County Courthouse at Newport (story in hand — Albert C. Nash, 1883–1884, Second Empire, SAH Archipedia — but its list
+#     point stands 70 m from OSM's *Campbell County Judicial Center*; check the 1884 building stands apart before a line);
+#     CN536 Citadel Building (story in hand — Samuel Hannaford, 1905, the Salvation Army's divisional headquarters until
+#     1967 — but no point: 114 E. Eighth St. has no house number in Photon); CN558 Union Central Life Annex Building (no
+#     source names the annex; Cass Gilbert's tower is served as *Fourth and Vine Tower*).
+#
+# `| new` UP FRONT (DuPage (1), Bergen (2)) on 15 lines: the four downtown pairs and neighbours (Brunswick-Balke-Collender
+#   and Reakirt, 16 m apart — two listed buildings at 130–132 and 126–128 E. Sixth; 620–622 Vine and Provident, 34 m apart;
+#   the *Cincinnati Enquirer Building* gem 37–49 m from both; Duttenhofer 49 m from the *St. Francis Xavier Church* gem);
+#   George Hatch House (the person's article *George Hatch*; the served *Brighton* 75 m); Frank Duveneck House and Studio
+#   (the painter's article *Frank Duveneck*); Isaac M. Wise Temple-Center (*Isaac M. Wise Temple* is Wikipedia's other name
+#   for the downtown *Plum Street Temple*); The Somerset Apartments (served *Haddon Hall* 52 m); The Crescent (served
+#   *Walter Field House* 78 m); Verona Apartments (hidden *Fechheimer Park* 46 m); Benjamin Dombar House and Studio,
+#   Eastern Hills YMCA, Regal Theater and Traction Company Building (each named apart from any article, with a building
+#   or article in its block). The other 8 have nothing within 100 m.
+# EXPECT on the dry run of THIS FILE ALONE (a QA read, not the commit): 23 new-seed, 0 review. Any `review` is a stop.
+#
+# OWED TO PART (iii-b) AND ON (102 rows, by area): Walnut Hills / Avondale / Evanston — CN174, CN179, CN215, CN216, CN221,
+#   CN225, CN231, CN266, CN271, CN274, CN276 (+ twin CN555), CN279, CN281; the west side — CN075, CN083, CN092, CN107,
+#   CN111, CN113, CN114, CN126, CN131, CN152 (Joseph G. Steinkamp, the Somerset's and Verona's architect); Hamilton County
+#   — CN304, CN306, CN314, CN332, CN335, CN336, CN351; Kenton County — CN396, CN398, CN401–CN406, CN413–CN418, CN421,
+#   CN424, CN426, CN428, CN429, CN435, CN442; Campbell County — CN448, CN452, CN457, CN458, CN461, CN463, CN466–CN472, CN474–CN477,
+#   CN481–CN487, CN493, CN495–CN498, CN500, CN502–CN505, CN507, CN508 (the rural German farmhouses near Alexandria are
+#   one 1983 group — look for its multiple-resource nomination first, FROM CLEVELAND (5)); Boone County — CN517, CN518,
+#   CN524, CN525; Local Landmarks with no point — CN532, CN534, CN538, CN545, CN547, CN548, CN552, CN553, CN554, CN559.
+Brunswick-Balke-Collender Building | @39.102942,-84.510604 | Built in 1891 as a showroom for the Brunswick-Balke-Collender Company, the country's most important maker of billiard tables and bar fixtures, this Chicago style building was bought by the Bolles-Brendamour sporting goods firm, which used it until 1984. | https://npgallery.nps.gov/GetAsset/eab4b9d0-1ccf-458f-aff9-5bcda3cb0d32 | new
+Reakirt Building | @39.102921,-84.510792 | Built in 1924 as a speculative office and light industrial tower for L.B. Reakirt, this ten-story Chicago Commercial Style building was designed by Samuel S. Godley, and a Chevrolet showroom filled its storefront when it opened. | https://npgallery.nps.gov/GetAsset/4cc0c05f-1ead-4675-b9fa-b1679ad16e0f | new
+Duttenhofer Building | @39.103132,-84.508666 | Completed in 1916 for Val Duttenhofer Sons to designs by Samuel S Godley, this was one of the first speculative office buildings in Cincinnati, with high ceilings and large windows for daylight and fresh air; it became offices for P&G in 1963. | https://architour.designlearnandbuild.org/buildings/duttenhofer-building | new
+H. & S. Pogue Service Building | @39.099,-84.514 | Designed by Hake and Hake and opened in March 1949, this was the service building of the H. & S. Pogue department store, holding goods and extra retail services until it was sold in 1966. | https://www.cincinnati-oh.gov/sites/planning/assets/310-Race-St---Local-Historic-Designation-Report.pdf
+Provident Savings Bank and Trust Co. | @39.1035356,-84.5131821 | Built in 1908 to designs by Harry Hake, this 11-story corner tower combined a bank with rented offices for Provident Bank, one of Cincinnati's largest regional banks, under local ownership for 104 years. | https://npgallery.nps.gov/GetAsset/fbdc2058-6926-4c94-90f0-2a3492933241 | new
+Building at 620–622 Vine Street | @39.103378,-84.513515 | Begun as the Greek Revival brick home of John Whetstone, this building became a restaurant around 1868 and is the last remaining example of a former saloon and billiard hall in downtown Cincinnati. | https://npgallery.nps.gov/GetAsset/772281d0-ea5f-49f4-ab5c-423d2ad22e73 | new
+Traction Company Building | @39.1010539,-84.5110577 | Designed by D.H. Burnham & Company in 1902 and completed in 1903, this building was the headquarters of the Cincinnati Traction Company, founded in 1901. | https://npgallery.nps.gov/GetAsset/863bc320-b9d9-45a6-a8a8-1a965bec5786 | new
+Regal Theater | @39.1081,-84.5281 | Opened as the 1,500-seat Casino Theater in 1914 and renamed the Regal in 1941, this West End theater became a center for Black culture and entertainment, with movies by day and jazz at night, until it closed in 1996. | https://www.axios.com/local/cincinnati/2026/09/04/black-arts-culture-regal-theater | new
+George F. Sands School | @39.115344,-84.53098 | Begun in 1910 and named for George F. Sands, this school became Sands Montessori in 1979 when several Montessori programs combined, and stayed open until 2002, when the school moved to Mount Washington. | https://www.diggingcincinnati.com/2015/03/george-f-sands-montessori-school.html
+George Hatch House | @39.118453,-84.528239 | Built between 1850 and 1853 for $50,000, this Greek Revival house with Italianate accents is best known as the home of George Hatch, mayor of Cincinnati from 1861 to 1863. | https://buildingcincinnati.blogspot.com/2011/03/historic-george-hatch-house-to-be.html | new
+Benjamin Dombar House and Studio | @39.2179,-84.5028 | Designed by Benjamin Dombar, a protégé and student of Frank Lloyd Wright, this house and studio was built in 1967-1968 as a local expression of Organic Architecture. | https://ohiohistory.org/wp-content/uploads/2024/06/SG100007421-Dombar-Benjamin-House-and-Studio-Hamilton-County.pdf | new
+Eastern Hills YMCA | @39.12569,-84.483326 | Completed in 1930 to designs by Charles F. Cellarius, this building on E. McMillan St. served as a branch of the Cincinnati YMCA until 2011. | https://soapboxmedia.com/?p=18266 | new
+The Alameda Flats | @39.147222,-84.488889 | A circa-1905 Beaux Arts court apartment building of three and a half stories, the Alameda holds 18 three-bedroom apartments around a wide, shallow courtyard on Reading Road. | https://npgallery.nps.gov/GetAsset/8bc38df1-fb8f-49f9-8502-d35317e6b167
+The Somerset Apartments | @39.14125,-84.4925 | Completed in 1896 by Thomas Emery's Sons, Cincinnati's foremost developer of apartment buildings, to designs by Joseph G. Steinkamp, this four-story Queen Anne building holds 24 apartments. | https://npgallery.nps.gov/GetAsset/a7735e38-bd56-4091-a63b-a6bef8cfed05 | new
+The Crescent | @39.151111,-84.487222 | Built around 1911 as an investment of Valentine Duttenhofer, Jr., this three-story Mediterranean Revival court apartment building wraps a U-shaped courtyard. | https://npgallery.nps.gov/GetAsset/84c2c4e7-1e76-4694-8eca-24b1da3810ca | new
+Poinciana Flats | @39.145278,-84.49 | A 1908 Queen Anne streetcar-suburb apartment building with Romanesque Revival details, the Poinciana holds 44 apartments of similar layout. | https://npgallery.nps.gov/GetAsset/013bdaea-e4e3-4282-a0c2-ca2f1289cf29
+Baldwin Piano Company Building | @39.1165629,-84.4982867 | Completed in 1921 to designs by Lockwood, Greene and Company, this was the headquarters and piano factory of the Baldwin Piano Company, then the largest manufacturer of pianos in the United States; Corporex bought it in 1986. | https://npgallery.nps.gov/GetAsset/42c43fa0-6633-498f-98b5-815b0719648f
+Windsor Public School | @39.122222,-84.49 | Built in 1886-1888 to designs by Henry Siter, with an annex by A. Lincoln Fechheimer in 1918, this Walnut Hills school stayed open until 2004. | https://npgallery.nps.gov/GetAsset/12f48ba9-f912-4888-a422-fb24b2291554
+Verona Apartments | @39.1243362,-84.4854781 | The Verona at 2356 Park Avenue was built circa 1906 by Thomas Emery's Sons to designs by Joseph G. Steinkamp, and carries a National Register of Historic Places marker. | https://www.hmdb.org/m.asp?m=187317 | new
+Isaac M. Wise Temple-Center | @39.152222,-84.485278 | Dedicated in 1927 at Reading Road and North Crescent, this temple merged with Reading Road Temple in 1931 and was sold in 1973, when services moved to the Plum Street Temple. | https://sites.google.com/site/hiddenjewishcincinnati/avondale/isaac-m-wise-center | new
+Cheviot Fieldhouse | @39.1560889,-84.6199599 | Built in 1936 to designs by Howard Gillespie, this fieldhouse has a facade stepped back in three tiers, a chevron brick cornice and a barrel-vaulted roof. | https://cincydeco.com/buildings/public-art-deco-buildings
+Madeira Railroad Depot | @39.1881408,-84.3630321 | The first passenger depot at this spot on the Marietta and Cincinnati Railroad opened in 1872; the last train used the depot in 1971, and Madeira bought it from CSX Transportation in 1998. | https://madeirahs.org/wp-content/uploads/2026/01/wbsite-MADEIRA-HISTORICAL-SOCIETY-CORNER-The-Depot_-Beginnings.pdf
+Frank Duveneck House and Studio | @39.0772,-84.5052 | Built by Joseph Duveneck about 1861, this Covington house was home to Frank Duveneck until his death in January 1919, and a studio was added around 1900. | https://heritage.ky.gov/historic-places/national-register/Property%20Listings/Kenton_DuveneckHouseAndStudio.pdf | new
