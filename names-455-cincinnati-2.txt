@@ -1,0 +1,114 @@
+# names-455-cincinnati-2.txt — #455 Cincinnati story batch, part (ii): the sort's unmapped and no-coordinate rows that have an
+# article, its 5 curated-row and 1 different-name rows, the 100-pin gate-drops union, and the 15 rows part (i) carried for a
+# source (drafted 2026-12-06).
+# Every line: Name | locate | one sentence in our own words | source URL [| new]. Batch file — do NOT run alone; the whole
+# Cincinnati batch (names-455-cincinnati-1a.txt … -1d.txt, this file and 455_hidden_curated.sql) dry-runs and commits in one
+# Mac session (handoff §6 THE FAST RUNBOOK (b), FROM SAN ANTONIO (16)).
+#
+# SOURCE: 455_sort_cincinnati.tsv (story-sort 2026.11.01b, prefix CN; on `main` at 26159ba). Every "SEED — unmapped" and
+# "NO LINE — no coordinate" row's story title was resolved through the Wikipedia API at the start (FROM CLEVELAND (5)): of
+# 186 rows, 27 have an article (17 unmapped, 10 no-coordinate); the other 159 are red links or list pages and stay for the
+# depth row. Read 2026-12-06: a fresh stored places:v34 read of all 45 stored tiles (42 box + ring, 980 pins — part (i) read
+# 974), a live serve of the same (all cache hits, curatedIndexRows 2,658) and the 110 approved gems in the ring.
+# CHECKS: every number and capitalised name in each sentence appears in its source text, whole words (FROM CLEVELAND (6) as
+#   amended; decades as "1880s"; Police Station No. 2's source is an all-capitals caption, so Broadway/Two/One match case-
+#   blind) — proven on this part with a planted 1895 (absent from the Purple People Bridge source) and the substring
+#   misspellings "Beckr" and "Newpor", all three caught; every line inside the box and in a stored tile (780_-1693 …
+#   784_-1690, read 2026-12-06); no name repeated across 1a–1d and this file, and no line named as any stored pin or gem
+#   (so FROM CLEVELAND (7)'s un-hiding does not apply — each #542 failure below is seeded under a name of its own); stored
+#   pins (served and hidden), live graves and approved gems and the lines of 1a–1d and this file within 100 m, read at the
+#   LINE's own coordinate; Wikipedia articles within 150 m by geosearch at the line's point for the 12 lines of (a) and (c)
+#   (only their own articles, and Sacred Heart's 80 m from Bellevue High School) — the 8 union lines (all `new`, each on
+#   its own hidden pin) and the curated points went unread: Wikipedia throttled the sandbox to ~1 call in 4 minutes. No two
+#   lines of parts (i)–(ii) sit within 30 m of each other.
+# POINTS: the article's own point, except — OSM's own feature by name or house number (Photon, FROM TAMPA (5)): Bromwell
+#   (W659196946, 69 Mt. Pleasant), Marianne (W148941845, 609 Fairfield), King Records (W42790900, 1540 Brewster — the article
+#   has no point), Roebling (W734667333) and Purple People (W734667335) bridges (no article point), Hannaford (W657031093,
+#   768 Derby — the article's point is ~100 m off), Pitman (W73811922, 1852 Columbia Pkwy); the list point where neither
+#   exists: Bellevue High School (330 Center St.; Photon has no house number), Lincoln-Grant (824 Greenup; none either).
+#   Spring Grove Cemetery's article point sits ON the *Grave of Salmon P. Chase* gem (0 m), so the line stands at the Ohio
+#   Historical Marker 53-31 (HMdb 171854's coordinate, beside the Lakeside Mausoleum at the cemetery's southwest corner).
+#   The union's 8 lines stand at their hidden pin's own coordinate.
+#
+# (a) THE 27 ARTICLE ROWS:
+#   LINES (8): CN016 John A. Roebling Suspension Bridge, CN038 Purple People Bridge (the list's "Newport and Cincinnati
+#     Bridge"), CN150 Spring Grove Cemetery (LIST POINT FAR 625 m — a large site, its own article in no stored row), CN226
+#     King Records Studio Buildings (the article is the label; written for its Brewster Avenue headquarters, named as the NRHP
+#     listing — Cleveland's May Company precedent), CN310 Jacob Bromwell House, CN411 Lincoln-Grant School (the article,
+#     *William Grant High School*, is the school; named as the building's listing), CN447 Bellevue High School (the 1905
+#     building at 330 Center St., not the current school at 201 Center the article's point marks), CN478 Marianne Theater.
+#   CUT — served (FROM SACRAMENTO (3), read at the article's point): CN077 Freeman Grant Cary Pleasant Hill Academy (served
+#     *Ohio Military Institute*, wiki_26664468, 0 m), CN242 Martin House (wiki_12350232, 0 m; the list point is 5.1 km off),
+#     CN308 Benham Mound (wiki_12186902, 0 m), CN345 Odd Fellows' Cemetery Mound (wiki_12352089, 0 m), CN356 Louis Sawyer
+#     House (wiki_12362694, 0 m — the sort's 171 m CHECK), CN395 GAR Monument in Covington (served *Grand Army of the Republic
+#     Monument*, osm_node4293702260, 47 m from the list point), CN437 Veteran's Monument in Covington (served *Veteran's
+#     Monument*, osm_node4293702261, 71 m), CN543 Laurel Court (served *Peter G. Thomson House*, wiki_12362878, 0 m).
+#   SETTLED BY PART (i) — local-landmark twins of its lines: CN535 Cincinnati Bell Building (= 1a's Cincinnati and Suburban
+#     Telephone Company Building, 9 m), CN544 Manse Hotel and Annex (= 1b's Manse Hotel, 0 m), CN546 Mercantile Library
+#     (= 1a's Mercantile Library of Cincinnati, 43 m).
+#   NO LINE: CN036 Majestic — gone: the showboat left the Cincinnati riverfront on April 4, 2019 (article point Greenup, Ky.);
+#     CN079 Cincinnati Street Gas Lamps — 1,100+ lamps across thirteen neighbourhoods, no one place; CN526 Clarke Farm Site,
+#     CN527 Devanney Site, CN528 East Fork Site, CN529 Snead Mound — Clermont County sites near Point Pleasant, Goshen,
+#     Batavia and Neville, all outside the box (east of 84.325 W), Clarke's address restricted.
+#   CARRIED for a point (FROM CLEVELAND (5)): CN444 Peter Barth Farm (private farm on Lower Tug Fork Rd.; the list point is
+#     ~1 km from the road Photon finds and cannot be checked), CN561 Former WLWT studio (a local landmark with no address —
+#     *WLWT* says Crosley Square, a converted Elks lodge downtown, left in 1999; find whether it stands before a line).
+# (b) THE SORT'S 6 PIN ROWS: CN412 Linden Grove Cemetery, CN427 Peaselburg and CN430 Ritte's Corner → 455_hidden_curated.sql;
+#   CN439 Wallace Woods and CN440 West Fifteenth Street CARRIED (no article — West Fifteenth's title is a disambiguation
+#   page — and no district text in this read; HMdb's Wallace Woods plates name single houses); CN488 → the line Sacred
+#   Heart Church (Bellevue, Kentucky) at the hidden pin (#542 fails: containing 782_-1690, stored only in 782_-1689), from
+#   the parish history (the article is two sentences), `new`.
+# (c) THE 15 ROWS CARRIED FROM PART (i):
+#   LINES (4): CN046 Police Station No. 2 (Cincinnati) (the Police Historical Society's station list), CN100 Samuel
+#     Hannaford House (WCPO), CN085 Cote Bonneville (Digging Cincinnati), CN262 Ben Pitman House (*Benjamin Pitman*).
+#   NO LINE — gone (FROM SACRAMENTO (5)): CN197 Edgecliff — *Edgecliff College*: "the Edgecliff House itself was
+#     individually granted the same designation in 1980; it has since been demolished".
+#   CARRIED AGAIN to the depth row (10; FROM SAN ANTONIO (13) — no story beyond listing metadata in any source search
+#     surfaced): CN124 Our Lady of Mercy High School, CN259 Peters–Kupferschmid House, CN205 Madam Fredin's Eden Park School,
+#     CN344 Nurre-Royston House, CN095 Freund–Heintz House, CN103 Hewson–Gutting House, CN105 Hulbert House and McAlpin
+#     Bridal Cottage, CN115 Melbourne Flats (39 W. McMillan), CN151 Spring Grove Cemetery Chapel (only blog and listing text),
+#     CN374 Charles Woodruff House (the Wyoming MRA's table gives "Victorian Italianate. c.1855" in a scrambled scan). Each
+#     Cincinnati nomination is on the National Archives catalog (the city's NR list links them): OLM 71985356, Peters–
+#     Kupferschmid 71989261, Fredin 71989061, Nurre-Royston 71989207, Freund–Heintz 71988949, Hewson–Gutting 71988977,
+#     Hulbert/McAlpin 71988959, Melbourne 71988855, Spring Grove Chapel 71985410 — fastest read in a browser.
+# (d) THE 100-PIN UNION (455_gate_drops_cincinnati.tsv: 76 shared, 19 leads-only, 5 gate-only; verdict column filled in both
+#   TSVs): 8 LINES below, each a #542 failure seeded at the pin under a name of its own, `new` (Behringer-Crawford Museum,
+#   The Goose Girl (MainStrasse Village), Lunken Airport World War II Memorial, Eden Park Presidential Grove, Capitoline
+#   Wolf Statue, Cincinnati, Stephen Foster Statue (Alms Park), Forest Devil (Kenneth Snelson), and CN488's Sacred Heart);
+#   7 CURATED ROWS → 455_hidden_curated.sql (Peaselburg, Ritte's Corner, Battery Bates, Trailside Nature Center, Cincinnati
+#   Gateway, Temple of Love, Florence Y’All Water Tower); 9 CUT (served: St. Peter's Lick Run, the Lincoln statue, Prospect
+#   Hill, McKinley School under the Irish Heritage Center, Fort Washington, the Madisonville site twice — *Mariemont
+#   Embankment and Village Site* redirects to it — and the Glendale district; part 1c's Taft line for the Taft House);
+#   20 NO LINE (8 Big Boy restaurant statues, 6 devotional statues and shrines, 2 peace poles, Ollie's Trolley and Newport on the
+#   Levee (commercial), the Greenhills GNIS district point, the Police Museum — closed its Reading Road space on March 22,
+#   2026 to relocate); 56 CARRIED to the depth row (veterans' memorials, small museums and historical societies, murals and
+#   public-art statues, the Devou ruins, the 2 gate-only pins outside the box — every pin with no place-specific source in
+#   this read). HMdb is behind a Cloudflare challenge from the sandbox (HTTP 403), so the union's marker read was by web search.
+# `| new` UP FRONT (DuPage (1), Bergen (2)) on the 13 lines with a stored pin or another article within reach, or named
+#   apart from their article's subject — the union's 8 (each on its own hidden pin; Foster 32 m from the served *Alms Park*,
+#   Lunken 25 m from the hidden aviation museum, Presidential Grove beside its hidden trail pins), Police Station No. 2
+#   (served *Guilford School building* 90 m, the hidden Fort Washington Monument 92 m), Bellevue High School (the current
+#   school's article ~250 m), Lincoln-Grant School and King Records Studio Buildings (named as their listings, not their
+#   articles), and Spring Grove Cemetery (grave gems across its grounds). The other 7 have nothing within reach and take
+#   their article's name (FROM PITTSBURGH (4)).
+# EXPECT on the Mac dry run: 20 new-seed. Then 455_hidden_curated.sql: 8 rows. Any `review` is a stop: read it before --commit.
+Jacob Bromwell House | @39.2234942,-84.4761617 | Built in 1876 for Jacob H. Bromwell, Wyoming's mayor from 1880 to 1886 and a Republican U.S. Representative from 1894 until 1903, this two-story Italianate house is shaped like the letter L, with matching bracketed porches on its front and rear. | https://en.wikipedia.org/wiki/Jacob_Bromwell_House
+Bellevue High School | @39.103368,-84.479479 | Built in 1905, this former home of Bellevue High School at 330 Center Street has an unusual third-floor auditorium and gymnasium whose dramatic vaulted ceiling is held up by a pair of massive pine arches with a cutwork pattern. | https://en.wikipedia.org/wiki/Bellevue_High_School_(Bellevue,_Kentucky) | new
+Marianne Theater | @39.1083725,-84.4812618 | Peter Smith opened this Art Deco single-screen theater on March 1, 1942 and named it for his daughter Blanche Marianne; it was Bellevue's primary theater until a fire in 1992 closed it for good, and the city bought it in 2014. | https://en.wikipedia.org/wiki/Marianne_Theater
+Lincoln-Grant School | @39.082222,-84.506111 | Covington's school for African American students moved to this building at 824 Greenup Street in 1932; its name joined Lincoln School and William Grant High School, named for Colonel William Letcher Grant, who donated the land for their first school. | https://en.wikipedia.org/wiki/William_Grant_High_School | new
+King Records Studio Buildings | @39.1446052,-84.4765532 | At this former headquarters at 1540 Brewster Avenue, Syd Nathan's King Records, founded in 1943 and the label that launched James Brown through Federal Records, recorded, mastered, printed, pressed and shipped its records all in-house. | https://en.wikipedia.org/wiki/King_Records_(United_States) | new
+John A. Roebling Suspension Bridge | @39.0928989,-84.5098665 | When it opened to traffic on January 1, 1867, John A. Roebling's bridge between Cincinnati and Covington was the longest suspension bridge in the world, the forerunner of his most famous design, the 1883 Brooklyn Bridge. | https://en.wikipedia.org/wiki/John_A._Roebling_Suspension_Bridge
+Purple People Bridge | @39.0984816,-84.4981197 | Opened on April 1, 1872 as the Newport and Cincinnati Bridge, Cincinnati's first railroad bridge across the Ohio River, this 2,670-foot bridge later carried streetcars and cars and is now for pedestrians only. | https://en.wikipedia.org/wiki/Purple_People_Bridge
+Spring Grove Cemetery | @39.1651,-84.52874722 | Founded in 1844 by members of the Cincinnati Horticultural Society and reshaped from 1855 by Adolph Strauch into a garden cemetery of lakes, trees and shrubs, this 733-acre cemetery is the third largest in the United States. | https://en.wikipedia.org/wiki/Spring_Grove_Cemetery | new
+Police Station No. 2 (Cincinnati) | @39.10032778,-84.50596389 | Built in 1913 at 314 Broadway, this was the station of police District Two until the district merged with District One in 1970, and some police units stayed on in the building. | https://police-museum.org/wp-content/uploads/2016/05/Cincinnati-Police-Buildings.pdf | new
+Samuel Hannaford House | @39.1715146,-84.5192018 | Samuel Hannaford, the famed Cincinnati architect and the first and only mayor of Spring Grove, built this modest Victorian house for his family on Derby Avenue in 1865 and remodeled it in the 1880s. | https://www.wcpo.com/home/home-tour/home-tour-famed-cincinnati-architects-personal-home-in-spring-grove-village-on-the-market
+Cote Bonneville | @39.17027778,-84.55583333 | Built in 1902 for Napoleon DuBrul to designs by W. W. Franklin, this castle-like house later belonged to Formica co-founder Herbert Faber, and from 1954 the Glenmary Sisters used it as a convent for training women to become nuns. | https://www.diggingcincinnati.com/2013/09/castle-on-mount.html
+Ben Pitman House | @39.1207272,-84.4808049 | Benn Pitman, who brought his brother Isaac's shorthand system to the United States and was official stenographer at the trials of President Abraham Lincoln's assassin, made his Cincinnati home in this house overlooking the Ohio River; he died in 1910. | https://en.wikipedia.org/wiki/Benjamin_Pitman
+Behringer-Crawford Museum | @39.081199,-84.53869 | Since 1950 the Behringer-Crawford Museum has filled the Eubank-Devou house, a Federal-style brick house to which William and Sarah Devou added a two-story stone addition in the style of a Swiss chalet, with the natural and cultural history of Northern Kentucky. | https://en.wikipedia.org/wiki/Devou_Park | new
+The Goose Girl (MainStrasse Village) | @39.084212,-84.517792 | Unveiled in October 1980 in George Steinford Park, this fountain by local sculptor Eleftherios Karkadoulias is based on the Grimm fairy tale The Goose Girl. | https://en.wikipedia.org/wiki/Mainstrasse_Village | new
+Lunken Airport World War II Memorial | @39.103443,-84.429261 | Unveiled in 2018, this memorial honors Lunken Airport's role in World War II, when from 1943 it was world headquarters of a Ferrying Division that directed more than 10,000 aircraft deliveries to locations all over the world. | https://vindyarchives.com/news/2018/aug/31/lunken-airport-cincinnati-unveil-world-war-ii-memo | new
+Eden Park Presidential Grove | @39.1158097,-84.491301 | Planted on the first Cincinnati Arbor Day in 1882 and platted by landscape architect Adolph Strauch, this grove was meant as an arboreal monument to every president from George Washington to Chester Arthur. | https://walnuthillsstories.org/stories/presidents-politics-and-forestry/ | new
+Capitoline Wolf Statue, Cincinnati | @39.117515,-84.48796 | Benito Mussolini gave Cincinnati its first she-wolf statue in 1929 and a larger one replaced it in 1931; the wolf was stolen from this spot at Eden Park's Twin Lakes on June 17, 2022, and a new one arrived on August 24, 2023. | https://en.wikipedia.org/wiki/Capitoline_Wolf_Statue,_Cincinnati | new
+Stephen Foster Statue (Alms Park) | @39.112251,-84.429588 | Installed in Alms Park in 1937, this bronze statue of Stephen Foster, author of My Old Kentucky Home, faces south towards the hills of Kentucky. | https://en.wikipedia.org/wiki/Alms_Park | new
+Forest Devil (Kenneth Snelson) | @39.133418,-84.516503 | Made in 1975 by Kenneth Snelson, Forest Devil is one of his floating compression sculptures, whose strength depends on the tension between rigid pipes and flexible cables. | https://en.wikipedia.org/wiki/Kenneth_Snelson | new
+Sacred Heart Church (Bellevue, Kentucky) | @39.1035351,-84.4811244 | Bishop Maes laid the cornerstone of this Gothic church at Division Street and Taylor Avenue on September 25, 1892 and dedicated it on October 2, 1893, for a parish dating to February 2, 1873, the first in the city of Bellevue. | https://sites.rootsweb.com/~kycampbe/sacredhearthistory.htm | new
