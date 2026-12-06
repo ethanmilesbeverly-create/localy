@@ -1,0 +1,48 @@
+# names-455-cincinnati-1d.txt — #455 Cincinnati story batch, part (i-d): the last "article in no tile" seeds — Covington,
+# Newport, Camp Springs (Kentucky) and Longworth Hall on Cincinnati's riverfront (drafted 2026-12-06).
+# Every line: Name | locate | one sentence in our own words | source URL [| new]. Batch file — do NOT run alone; the whole
+# Cincinnati batch (names-455-cincinnati-1a.txt … -1d.txt, later parts' names files and any 455_hidden_curated*.sql)
+# dry-runs and commits in one Mac session (handoff §6 THE FAST RUNBOOK (b), FROM SAN ANTONIO (16)).
+#
+# SOURCE: 455_sort_cincinnati.tsv (story-sort 2026.11.01b, prefix CN; on `main` at 26159ba). Part (i-d) = the sort's last
+# 14 "SEED — article in no tile (#539)" rows, south of 39.0985 N or outside parts (i-a)–(i-c). With this part all 160 of
+# the action's rows are settled: 134 lines (1a 47, 1b 40, 1c 33, 1d 14), 2 cut as served (Fire Museum, Mecklenburg
+# Gardens; part (ii)'s CN013 settled with the Fire Museum), 4 gone (Palace Theatre, Wesley Chapel, Police Station No. 5, the
+# Rattermann House), 5 twin rows folded into their pair's line, and 15 carried to part (ii) for a source.
+# Each line is named exactly as its article, written from the article (plain-text extract read 2026-12-06), at the
+# article's own point except the cathedral (below), and passed the mechanical checks (FROM SAN ANTONIO (12), FROM LAS
+# VEGAS (6), FROM SACRAMENTO (3)): every number and capitalised name in its source, matched as whole words (FROM
+# CLEVELAND (6) as amended) — proven on this part with a planted 1900 in the Longworth Hall line (absent from its source)
+# and the substring misspellings "Goebe" and "Carte", all three caught; inside the box, and each line's tile is a stored
+# tile (782_-1690; St. Joseph, Camp Springs 780_-1687; read 2026-12-06); no name repeated across 1a–1d; stored pins
+# (served and hidden, 974 across 45 stored tiles), live graves and approved gems (110 in the ring) and the other lines of
+# 1a–1d within 100 m, and Wikipedia articles within 90 m, read at the LINE's own coordinate. Live serve read 2026-12-06:
+# curatedIndexRows 2,658.
+# READ BY HAND:
+#   CN382 Cathedral Basilica of the Assumption — the live grave *Grave of Camillus Paul Maes* (#455's graves pass, QA-passed
+#     2026-11-06) sits on the article's exact point (39.078333, −84.508056). The line is placed at OSM's own cathedral
+#     (W123059448, Photon), 27 m from the grave: two subjects, the cathedral and the bishop who laid its cornerstone,
+#     the one pair in this batch under 30 m (FROM SAN ANTONIO (12) — a reason, like Cleveland's St. John's bishops).
+#     Flagged new. The grave is not this part's to move.
+#   CN379 Bavarian Brewing Company — the article is the brewery; the line is written for what stands at its point, the 1911
+#     Brew and Mill Houses, now part of the Kenton County Government Center (2019) with a brewery exhibit.
+#   CN438 Wadsworth Electric Manufacturing Company — the article is the company; the line is written for its 11th Street
+#     building, completed in March 1923, the NRHP listing.
+# `| new` UP FRONT (DuPage (1), Bergen (2)) on the 3 lines with something within reach — the cathedral (the Maes grave,
+#   hidden St. Mary's Park 83 m), the Odd Fellows Hall (*Gateway Community and Technical College* article 56 m) and the
+#   Third Street Motor Car Company Building (hidden *Newport History Museum* 74 m). The other 11 take their article's name.
+# EXPECT on the Mac dry run: 14 new-seed. Any `review` is a stop: read it before --commit.
+Longworth Hall | @39.09555556,-84.52444444 | Built by the Baltimore and Ohio Railroad in 1904 as the B&O Freight Terminal, this five-story brick warehouse was reported to be the longest structure of its type in the world at 1,277 feet. | https://en.wikipedia.org/wiki/Longworth_Hall
+Bavarian Brewing Company | @39.07722222,-84.51805556 | Founded in 1866 by Julius Deglow, the Bavarian Brewery made its flagship beer, Bavarian's, here until 1966; its 1911 Brew and Mill Houses became part of the Kenton County Government Center in 2019, with a Bavarian Brewery Exhibit inside. | https://en.wikipedia.org/wiki/Bavarian_Brewing_Company
+Daniel Carter Beard Boyhood Home | @39.08916667,-84.50555556 | Built in 1821 above the Licking River, this brick house was the boyhood home of Daniel Carter Beard, a founder of the Boy Scouts of America, who as a boy here called himself and his friends the "Boone Scouts". | https://en.wikipedia.org/wiki/Daniel_Carter_Beard_Boyhood_Home
+Cathedral Basilica of the Assumption (Covington, Kentucky) | @39.0781956,-84.5083075 | Designed by Leon Coquard with an exterior modeled on Notre-Dame Cathedral in Paris, this cathedral was begun under Bishop Camillus Paul Maes and dedicated in 1901, and became a minor basilica in 1953. | https://en.wikipedia.org/wiki/Cathedral_Basilica_of_the_Assumption_(Covington,_Kentucky) | new
+LaSalette Academy | @39.08388889,-84.50666667 | Established in 1856, this Greenup Street parochial school taught girls through high school, integrated in 1955, graduated its last class in 1977 and became the LaSalette Garden Apartments for seniors. | https://en.wikipedia.org/wiki/LaSalette_Academy
+Mother of God Roman Catholic Church (Covington, Kentucky) | @39.08388889,-84.5125 | Built for a German congregation that bought its lot in 1842, Mutter Gottes Kirche has twin renaissance towers and murals by Vatican artist Johann Schmitt, an early teacher of Frank Duveneck, who was baptized in the parish in 1848. | https://en.wikipedia.org/wiki/Mother_of_God_Roman_Catholic_Church_(Covington,_Kentucky)
+Odd Fellows Hall (Covington, Kentucky) | @39.08585278,-84.51048611 | Built in 1856 by the Independent Order of Odd Fellows, this hall honored Ulysses S. Grant with a reception after the Civil War, and in 1900 about 10,000 people filed past the body of assassinated governor William Goebel here. | https://en.wikipedia.org/wiki/Odd_Fellows_Hall_(Covington,_Kentucky) | new
+Trinity Episcopal Church (Covington, Kentucky) | @39.0875,-84.51083333 | Built between 1857 and 1859 at Fourth and Madison for a parish founded on November 24, 1842, this Gothic Revival church is the second-largest parish in the Episcopal Diocese of Lexington. | https://en.wikipedia.org/wiki/Trinity_Episcopal_Church_(Covington,_Kentucky)
+Wadsworth Electric Manufacturing Company | @39.07916667,-84.51 | Completed in March 1923 on 11th Street for the company George B. and Harry Wadsworth formed in 1904, whose safety switch let homeowners replace their own fuses, this building housed a firm that had grown to 100 employees. | https://en.wikipedia.org/wiki/Wadsworth_Electric_Manufacturing_Company
+Bellevue (Newport, Kentucky) | @39.09638889,-84.4925 | The homestead of General James Taylor, Jr., Bellevue stands on a small rise overlooking the Ohio River toward Cincinnati, and was later the Vonderhaar & Stetter Funeral Home. | https://en.wikipedia.org/wiki/Bellevue_(Newport,_Kentucky)
+St. Joseph Catholic Church (Camp Springs, Kentucky) | @38.99388889,-84.36166667 | Completed in 1865 on a promontory overlooking the valley for a parish of mostly German immigrants, this belfried brick church is known for the altarpieces and murals inside. | https://en.wikipedia.org/wiki/St._Joseph_Catholic_Church_(Camp_Springs,_Kentucky)
+St. Paul's Episcopal Church (Newport, Kentucky) | @39.09277778,-84.49694444 | Built in 1871 on Court Place for a congregation founded on Easter Sunday in 1844, St. Paul's replaced the small brick Methodist church on Court Place that the parish bought for $500. | https://en.wikipedia.org/wiki/St._Paul's_Episcopal_Church_(Newport,_Kentucky)
+Salem Methodist Episcopal Church and Parsonage (Newport, Kentucky) | @39.08833333,-84.49305556 | Built in 1882 for a congregation founded by German-born pastor John George Schaal, this church lost its steeple to a tornado in 1986 and is now home to Stained Glass Theatre. | https://en.wikipedia.org/wiki/Salem_Methodist_Episcopal_Church_and_Parsonage_(Newport,_Kentucky)
+Third Street Motor Car Company Building | @39.09527778,-84.49416667 | Built in 1916, this automobile showroom with tapestry brickwork and geometrical detailing influenced by the Craftsman style is one of northern Kentucky's finest examples of its increasingly rare building type. | https://en.wikipedia.org/wiki/Third_Street_Motor_Car_Company_Building | new
