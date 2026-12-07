@@ -1,0 +1,45 @@
+# names-455-cincinnati-3d.txt — #455 Cincinnati story batch, part (iii-d): the last red links with a source in reach —
+# Mount Airy, Covington, Ludlow, Bromley, Taylor Mill, Dayton and Florence (drafted 2026-12-06).
+# Every line: Name | locate | one sentence in our own words | source URL [| new]. Batch file — do NOT run alone; it joins
+# names-455-cincinnati-3a.txt, -3b.txt and -3c.txt in part (iii)'s own Mac session (handoff §6 THE FAST RUNBOOK (b)).
+# Parts (i)–(ii) are LIVE; their 154 lines are not in this file and must not be re-run.
+#
+# SOURCE: the 42 rows part (iii-c) left owed. This part reads 9 into lines and settles 13 more; 20 stay owed (end).
+# Sources: NPGallery nominations (the smaller asset is the text for these 1970s–90s Kentucky listings — handoff FROM
+# CINCINNATI (3)) and CityBeat for the Mount Airy towers (a 2019 Local Landmark, OSM's *Mount Airy Water Tower*,
+# W49231068, gives the point). Read 2026-12-06 (part (iii-a)'s read): 45 stored tiles, 987 pins, curatedIndexRows 2,820.
+# CHECKS: every number and capitalised name in each sentence appears in its saved source text, whole words — proven on
+#   this part with a planted 1926 (the towers are 1927) and the misspelling "Hellmn", both caught. CHECKER FIX this part:
+#   the first plant, "Hellman", PASSED because the source names the company "Hellman Lumber" — a substring plant must be
+#   a spelling the source does not contain anywhere (FROM CLEVELAND (6) as amended); and the tokenizer now keeps
+#   "1930s"/"19th" whole, so a decade or ordinal is matched as written (parts (iii-a)–(iii-c) re-checked clean under it).
+#   Every line inside the box and in a stored tile; no name repeated across parts (i)–(iii-d) or shared with a stored pin
+#   or gem; stored pins, graves, gems and every earlier line within 100 m at each line's own point. Geosearch not read.
+# POINTS: Mount Airy Water Towers at OSM's building; every other line at its NRHP list point.
+#
+# SETTLED HERE WITHOUT A LINE (13):
+#   CARRIED for a point — Local Landmarks the city's list gives no address for, and Photon finds none by name: CN532
+#     Benjamin Stewart Home, CN534 Carthage Flagpole, CN538 Farmers Hotel, CN547 Moore-Knight House, CN552 Riverview
+#     Playground Entrance, CN553 Sayler Park Indian Statue, CN554 St. Louis Church, CN559 Williams YMCA; CN545 Masonic
+#     Temple (a story is in reach for the 1928 Hake and Kuck temple on East Fifth — Waymarking — but nothing confirms the
+#     landmark list means that building; confirm against the city's landmark page first).
+#   CARRIED for a standing check: CN403 JOHN W. HUBBARD (sternwheeler) — the 1936 boat was the *Mike Fink* floating
+#     restaurant at the foot of Greenup Street when listed (~1982); confirm it is still there before a line.
+#   CARRIED for a source: CN418 Moser Family Houses, CN495 August Sauer House (unreadable scans), CN482 Posey Flats (the
+#     NPGallery asset read is the photo sheet).
+#
+# `| new` UP FRONT on 2 lines: Amos Shinkle Summer Residence (the person's article *Amos Shinkle*); Florence Hotel (the
+#   served *Florence Fire Station* 96 m). The other 7 have nothing within 100 m.
+# EXPECT on a dry run of this file alone (a QA read, not the commit): 9 new-seed, 0 review. Any `review` is a stop.
+#
+# OWED — every row a source search did not reach in parts (iii-a)–(iii-d), for the part (iii) close: CN304 CN306 CN314 CN335 CN401 CN402 CN406 CN415 CN424 CN426 CN429 CN442 CN466 CN467 CN486 CN497 CN507 CN518 CN524 CN525
+#   (plus every row these files list as CARRIED). With this file, part (iii) has 62 lines across (iii-a)–(iii-d).
+Mount Airy Water Towers | @39.1902,-84.5709 | Designed by Water Works Commissioner J.A. Hiller and built in 1927 on the highest point in Cincinnati, 962 feet above sea level, these castle-like towers held an 8.3 million-gallon reservoir. | https://www.citybeat.com/news/mt-airys-iconic-water-towers-one-step-away-from-local-historic-designation-12166240
+Amos Shinkle Summer Residence | @39.0303,-84.5756 | Built circa 1866 for Amos Shinkle, the Covington coal businessman who helped complete the Covington and Cincinnati Suspension Bridge, opened in 1867, this Italianate summer house was remodeled with a two-story portico in the 1930s. | https://npgallery.nps.gov/GetAsset/518dfe0c-d74d-4591-9a04-0ad1f3b4494b | new
+Kenney's Crossing | @39.09,-84.529 | Built in 1880 for the Kenney family, who lived here until 1922, this house gave its name to the trolley stop across Highway Avenue, Kenney's Crossing, which served West Covington until streetcar service ended in 1939. | https://npgallery.nps.gov/GetAsset/3b60206a-592b-4a1f-9f2c-62714c7d4b15
+Pleasant Run Stone House I | @39.0751,-84.5582 | Built around 1840, by tradition by a German from Pennsylvania who built other stone houses on the creek, this is one of a pair of dry-stone houses on Pleasant Run. | https://npgallery.nps.gov/GetAsset/f1db46a0-937b-4686-8fbb-a9dc693e6be4
+Maxwell House | @39.0958,-84.5415 | Probably built around 1880, this house at 27 River Road is a good example of a late 19th century riverfront home, the only extant example in Ludlow. | https://npgallery.nps.gov/GetAsset/615bbc93-5190-49de-ac3c-4856a6719721
+Hellman Lumber and Manufacturing Company | @39.0764,-84.5144 | Founded in 1879 by German immigrant Clemens Hellmann, this lumber dealer and manufacturer of sash, windows, and doors built its warehouse between 1886 and 1894, made flood boats during the 1937 flood, and stayed in the family until 2005. | https://npgallery.nps.gov/GetAsset/9519bbdc-ca4d-4041-895e-a276d770648b
+Prettyman Merry House | @39.0804,-84.5636 | Built around 1800 for Prettyman Merry, this Federal house is the only visible reminder in Bromley of Kentucky's settlement period. | https://npgallery.nps.gov/GetAsset/352f21c6-b656-4699-a67a-2554002199c3
+Florence Hotel | @39.0017,-84.6269 | Built in the 1870s as a hotel and named in the 1883 atlas, this building is a good example of hotel keeping in Florence in the period 1870-1930. | https://npgallery.nps.gov/GetAsset/b38793d8-e50a-4029-8ecf-d77d5a46dca4 | new
+Dayton High School | @39.1094,-84.4769 | Built in 1924-25 after the earlier school on the site burned, with a gymnasium-auditorium paid for by local civic groups, Dayton High School served for almost fifty years until a replacement was built nearby in 1982-83. | https://npgallery.nps.gov/GetAsset/a9da0fda-1456-40e2-8bdb-f6a19dbd924e
