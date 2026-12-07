@@ -1,0 +1,56 @@
+# names-455-cincinnati-3e.txt — #455 Cincinnati story batch, part (iii-e): the 20 rows parts (iii-a)–(iii-d) left
+# unsearched — Arlington Heights, Delhi, Newtown, Ludlow, Fort Mitchell, Covington, Fort Thomas, Bellevue, Florence and
+# Boone County (drafted 2026-12-06).
+# Every line: Name | locate | one sentence in our own words | source URL [| new]. Batch file — do NOT run alone; it joins
+# names-455-cincinnati-3a.txt, -3b.txt, -3c.txt and -3d.txt in part (iii)'s own Mac session (handoff §6 THE FAST RUNBOOK (b)).
+# Parts (i)–(ii) are LIVE; their 154 lines are not in this file and must not be re-run.
+#
+# SOURCE: the 20 rows listed OWED in -3d.txt's header. This part reads 17 into lines and carries 3 (below); none stay
+# unsearched. Sources: NPGallery nominations by composed URL (handoff FROM CINCINNATI (3)) — for the 1984 Ludlow and
+# Covington listings and the 1986 Bellevue listing the first asset was the photo sheet and the OTHER asset the text;
+# the Ohio History Connection's SG PDF (Arlington School); the Kentucky Heritage Council's PDFs (Magnus Metal, Overman &
+# Schrader); LINK nky's centennial article on the Fort Thomas Woman's Club (no nomination posted for the 2023 listing).
+# Read 2026-12-06: 989 stored pins in the box and its ring, 264 gems, curatedIndexRows 2,820 (unchanged since (iii-a)).
+# CHECKS: every number and capitalised name in each sentence appears in its saved source text, whole words (the
+#   sentence's first word excepted) — proven on this part with a planted 1935 (the school is 1934) and the misspelling
+#   "Grunkemeier" (grep -w'd absent from the source first, FROM CINCINNATI (3)(d)), both caught; 17 of 17 clean. Every
+#   line inside the box and in a stored tile; no name shared with parts (i)–(iii-d) (216 lines), a stored pin or a gem;
+#   stored pins, gems and every earlier line within 100 m at each line's own point. Geosearch not read.
+# POINTS: every line at its NRHP list point. "(CP337)" (a survey number) dropped from the Grote line's name.
+# A SOURCE CONFLICT AVOIDED: the E.O. Robinson nomination gives his death as 1934 in one place and 1938 in another; the
+#   line uses neither.
+#
+# SETTLED HERE WITHOUT A LINE (3), all CARRIED for a source to the depth row born at #455's close:
+#   CN314 Cincinnati & Suburban Bell Telephone Co. Norwood Exchange (NRHP 100013385, a 2025 listing — no nomination
+#     posted by NPS or the Ohio History Connection yet); CN442 The Wolke House (NRHP 100011311, listed 2025-04-21 — the
+#     Kentucky Heritage Council has not posted it); CN507 John Weber Farm (NRHP 07000672, part of the Four Mile Creek
+#     German settlement group — NPGallery holds only the 22 KB "not yet digitized" placeholder; the National Archives
+#     record is catalog.archives.gov/id/123846079).
+#
+# `| new` UP FRONT on 5 lines: House at 855–857 Oak Street and House at 859 Oak Street (each other, 95 m — both by the
+#   same builder); Virginia Corey Goodridge House (served *Florence Fire Station* 66 m, part (iii-d)'s *Florence Hotel*
+#   40 m); Dr. Gladys Rouse Office and House (served *John Delehunty House* 47 m); Joseph Martin House (the served
+#   Wikipedia pin *Martin House (Cincinnati, Ohio)* 166 m off is a DIFFERENT house — John C. Martin's 1847 farmhouse at
+#   6500 Beechmont Ave. — so the line stands, flagged so the judge never folds it into that pin). The other 12 have
+#   nothing within 100 m.
+# EXPECT on a dry run of this file alone (a QA read, not the commit): 17 new-seed, 0 review. Any `review` is a stop.
+#
+# With this file, part (iii) has 79 lines across (iii-a)–(iii-e), and every one of part (iii)'s rows is settled: a line,
+#   a cut, a twin, or CARRIED (listed in each file's header) to the depth row.
+Arlington School | @39.2181,-84.4547 | Designed by the firm of Grunkemeyer & Sullivan and completed in 1934, this school served Arlington Heights for 80 years until it closed its doors in 2014, after which the building was repurposed as an alternative for high school students. | https://www.ohiohistory.org/wp-content/uploads/2024/06/SG100008459-Arlington-School-Hamilton-County.pdf
+Joseph and Cecilia Bappert House | @39.123056,-84.633889 | This Norman Revival house was built around 1936 for Joseph Bappert, a Kroger Grocery and Baking Company executive of 40 years and its Vice-President for 13, and his wife Cecilia, who in 1943 hired Mathias Noheimer to decorate its rathskeller. | https://npgallery.nps.gov/GetAsset/9bacb3aa-b41c-4ff2-a143-a721f02a3e8a
+Joseph Martin House | @39.12935,-84.35974 | Built around 1836, this frame house was the second home of Joseph Martin, an early settler who cleared and planted a large farm outside Mercer's Station, which became Newtown, and who died in the house in 1845. | https://npgallery.nps.gov/GetAsset/459f2c2a-0af4-40f3-8860-871a47c1f65f | new
+House at 855–857 Oak Street | @39.085833,-84.556944 | Built around 1920 by local developer Elmer Browning, this stucco house is the only example of the Mission Revival style in Ludlow. | https://npgallery.nps.gov/GetAsset/ecd957c9-c6c6-4cf0-8e8f-a16e42ee5a93 | new
+House at 859 Oak Street | @39.085278,-84.557778 | Built around 1920 by Elmer Browning, a local developer who also built the Mission Revival house at 855-857 Oak, this house with an obelisk and a lotus-like column on its porch is the only example of Egyptian Revival in Ludlow. | https://npgallery.nps.gov/GetAsset/4ead58ca-e7c0-465f-a60d-26bd998afea1 | new
+Kruempelman Farmhouse | @39.056389,-84.548611 | Built in 1890 to replace an earlier farmhouse destroyed by fire, this house stands on land the Kruempelman family bought in 1830 and long worked as a truck farm supplying the Cincinnati market. | https://npgallery.nps.gov/GetAsset/9c6a412f-b7cd-405e-b98e-b3827ef16936
+Magnus Metal Company Building | @39.0952,-84.5427 | Built between about 1913 and 1933, this industrial building made steel steam and electric railroad journal bearings and engine castings for the Magnus Metal Company, once the city's third largest employer, until it stopped operating on Highway Avenue by 1940. | https://heritage.ky.gov/historic-places/national-register/Documents/Magnus%20Metal%20Company%20Building.pdf
+Overman & Schrader Cordage Company | @39.0713,-84.5114 | Built in 1899 by the Overman & Schrader Cordage Company to make hard fiber cordage, this brick factory was taken over in 1919 by Hooven & Allison, a cordage company from Xenia, Ohio, and is the last building left from the site's textile heyday. | https://heritage.ky.gov/historic-places/national-register/Documents/Kenton%20County,%20Overman%20and%20Schrader%20Building,%20final.pdf
+Robert Patton House | @39.064167,-84.502778 | Probably built around 1855 for Robert Patton, the realtor, lawyer and developer who platted the adjoining Patton Sub-Division in 1852, this house is traditionally linked to John G. Carlisle, though he never owned it. | https://npgallery.nps.gov/GetAsset/a0cb4dc5-94e8-4c69-93ae-8d529634f1a7
+Pleasant Run Stone House II | @39.071806,-84.56 | Built in the second quarter of the 19th century, by tradition by a German from Pennsylvania, this is one of two dry-stone houses on Pleasant Run, with eyebrow windows and solid stone lintels. | https://npgallery.nps.gov/GetAsset/0fab6977-fa81-47d7-9539-147954c52ccd
+Fort Thomas Women's Club | @39.0788,-84.4484 | Once a telephone building, this structure at North Fort Thomas and Highland Avenues was bought by the Club in February 1941 and recycled into its clubhouse. | https://linknky.com/?p=76197
+Grote Manufacturing Company Building | @39.1007,-84.4788 | Built in 1924 for the National Colortype Company and later bought by William and Walter Grote, this factory gained its present appearance in 1946, and the Kent Corporation made cabinetry here until it closed in 1990. | https://npgallery.nps.gov/GetAsset/d9881253-e5b0-4f31-a6a7-73752a369759
+E.O. Robinson House | @39.035105,-84.447102 | Designed by architect G.C. Burroughs and built around 1909 for Edward O. Robinson, a key figure in Kentucky's early 20th century forest industry, this manor house was featured in the 1915 magazine Architectural Design. | https://npgallery.nps.gov/GetAsset/e4e4716f-f128-4453-b6f6-b508f03fc513
+Joseph Seiter House | @39.103056,-84.483889 | Begun in 1894 and finished in 1895 for Joseph Seiter, a German-born tailor who developed Seiter's Addition in Bellevue, this Queen Anne duplex replaced the family's original house, and the Seiter family kept it until 1920. | https://npgallery.nps.gov/GetAsset/f838a152-5ce4-4770-b9d2-28b21b89c3cb
+Virginia Corey Goodridge House | @39.001389,-84.626667 | Built in 1922 on the site of the Southern Hotel for farmer William Horace Goodridge and his wife Virginia as their retirement home, this house was hers until her death in 1968. | https://npgallery.nps.gov/GetAsset/33b6464d-8689-4b45-b628-9acc24e53432 | new
+Henry and Agnes Rolsen House | @39.073333,-84.639167 | Built around 1858 on 40 acres Henry Rolsen bought from John and Rose Hanlan that December, this house later passed to William Wiemer and in 1904 to his only child, Emma A. Wernz, whose family kept it for 47 years. | https://npgallery.nps.gov/GetAsset/7e3ec2aa-7fee-4ed2-acca-9f98f972c37f
+Dr. Gladys Rouse Office and House | @39.003056,-84.62375 | Built around 1926 for Dr. Gladys Rouse, who married Robert Bernard Rouse in 1914 and lived here with him, this was her office and home until her death in 1970. | https://npgallery.nps.gov/GetAsset/994b7004-2d34-4c00-9277-370a6e266bbc | new
