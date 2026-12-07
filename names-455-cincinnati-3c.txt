@@ -1,0 +1,56 @@
+# names-455-cincinnati-3c.txt — #455 Cincinnati story batch, part (iii-c): red links on Cincinnati's west side,
+# Northside, Clifton, Avondale, Evanston, Hyde Park, Bond Hill and the Hamilton County suburbs (drafted 2026-12-06).
+# Every line: Name | locate | one sentence in our own words | source URL [| new]. Batch file — do NOT run alone; it joins
+# names-455-cincinnati-3a.txt, -3b.txt and the later part (iii) files in part (iii)'s own Mac session (handoff §6 THE
+# FAST RUNBOOK (b)). Parts (i)–(ii) are LIVE; their 154 lines are not in this file and must not be re-run.
+#
+# SOURCE: the 69 rows part (iii-b) left owed (its header lists them). This part reads 14 into lines and settles 13 more;
+# 42 stay owed. Sources by web search and the chat's fetch tool (FROM CINCINNATI (2)–(3)): NPGallery nominations where
+# digitized (Kirby Road School, the Masonic temple, Lowrie, Bon Air, South Crescent Arms); the Ohio History Connection's
+# SG-numbered PDFs for the 2024 listings (Potter's Field); otherwise Clio, the Price Hill Historical Society, WVXU,
+# Docomomo, the NPS place page, Mount St. Joseph University, Remarkable Ohio's marker summary and MDWiki. NOTE: NPGallery
+# holds only the 22 KB cover sheet ("not yet digitized") for most 2005–2012 Cincinnati listings, and nothing at all for
+# listings after ~2022 — search for the local press or the state PDF instead.
+# Read 2026-12-06 (part (iii-a)'s read): 45 stored tiles, 987 pins (394 served), curatedIndexRows 2,820, 264 gems.
+# CHECKS: every number and capitalised name in each sentence appears in its saved source text, whole words — proven on
+#   this part with a planted 1913 (Kirby Road School is 1910) and the substring misspelling "Schlack" (inside
+#   "Schlacks"), both caught; every line inside the box and in a stored tile; no name repeated across parts (i)–(iii-c)
+#   or shared with a stored pin or gem; stored pins, graves, gems and every earlier line within 100 m, read at each
+#   line's own point. Wikipedia geosearch not read (throttled).
+# POINTS: every line at its NRHP list point (Photon has no house numbers on these blocks).
+#
+# SETTLED HERE WITHOUT A LINE (13):
+#   TWIN: CN555 St. Marks Church (the Local Landmark twin of CN276, a line here).
+#   CARRIED for a source, searched once (FROM SAN ANTONIO (13)) — NPGallery shows the cover sheet only and no other
+#     source in reach told the place: CN075 Frederick E. and Catherine Bullerdick House, CN083 Clifton Methodist
+#     Episcopal Church, CN092 Fairview Public School and Annex, CN114 Matthew McWilliams House, CN126 Parkside Apartments,
+#     CN221 Hyde Park Methodist Episcopal Church, CN215 Edward Hart House, CN216 Hauck-Heine House, CN225 Kerper and
+#     Melbourne Terrace Apartments, CN266 The President Apartments; CN179 Cincinnati Hebrew Day School (only a catalogue
+#     title naming Benjamin Dombar's plans for the Dawn Road building); CN271 Riverview House Apartments (the one source
+#     gives "built in 1902" for a nine-floor, 110-unit building — doubtful; check the nomination first).
+#
+# `| new` UP FRONT on 6 lines: St. Mark's Church and Rectory (named apart from any article; its Local Landmark twin
+#   folded); Joseph G. Steinkamp House (the architect, named on part (iii-a)'s Somerset and Verona lines); S. Gale and
+#   Agnes P. Lowrie House (the *Boulter House* gem 59 m); The South Crescent Arms (part (iii-a)'s *The Crescent* line and
+#   the served *Walter Field House* 77 m); Robert F. Schulkers House (*Seckatary Hawkins* is an article); Mater Dei
+#   Chapel (the served *Mount St. Joseph University* 67 m). The other 8 have nothing within 100 m.
+# EXPECT on a dry run of this file alone (a QA read, not the commit): 14 new-seed, 0 review. Any `review` is a stop.
+#
+# OWED TO PART (iii-d) AND ON (42 rows): Hamilton County — CN304, CN306, CN314, CN335; Kenton County — CN398, CN401,
+#   CN402, CN403, CN404, CN406, CN415, CN416, CN417, CN418, CN424, CN426, CN428, CN429, CN435, CN442; Campbell County —
+#   CN458, CN466, CN467, CN482, CN486, CN495, CN497, CN507; Boone County — CN517, CN518, CN524, CN525; Local Landmarks
+#   with no point — CN532, CN534, CN538, CN545, CN547, CN548, CN552, CN553, CN554, CN559.
+Kirby Road School | @39.1678,-84.5458 | Constructed in 1910 to designs by Elzner and Anderson, this three story buff brick primary school in Northside ceased being a school in 2005. | https://npgallery.nps.gov/GetAsset/15eb9146-665f-4363-b975-713e9095262d
+Potter's Field at West Price Hill | @39.1188,-84.5907 | The city acquired this land in 1852 and buried about 20,000 people here, most without money or family, until burials ceased in 1981; part of it became Rapid Run Park in 1934. | https://www.ohiohistory.org/wp-content/uploads/2024/06/SG100010226-Potters-Field-at-West-Price-Hill-Hamilton-County.pdf
+St. Mark's Church and Rectory | @39.1425,-84.4709 | Built by Henry Schlacks from 1914 to 1916 at a cost of $150,000, with Joseph G. Steinkamp & Brothers as associate architect, this Evanston basilica held its final service for its predominantly African American parish on July 25, 2010. | https://theclio.com/entry/117845 | new
+Masonic Temple Price Hill Lodge, No. 524 | @39.1071,-84.5647 | Designed by Samuel Hannaford & Sons, its cornerstone laid July 15, 1911, this temple was home from 1912 to Price Hill Lodge, No. 524, instituted in 1882 with twelve charter members, until the lodge left in 1989. | https://npgallery.nps.gov/GetAsset/1f740cdc-b28d-4217-8c89-cbd6d6f515f9
+Joseph G. Steinkamp House | @39.1092,-84.5819 | In 1927 architect Joseph G. Steinkamp, whose firm with his brother Bernard designed close to 300 structures including the Mercantile Library Building and the Hotel Metropole, designed this unique stone home at 916 Suire Avenue for himself. | https://pricehill.org/Price-Hill-History/Joseph-Steinkamp | new
+S. Gale and Agnes P. Lowrie House | @39.1522,-84.5225 | Designed in 1934 by G. Marshall Martin of Potter Tyler & Martin for University of Cincinnati professor S. Gale Lowrie and his wife, artist Agnes P. Lowrie, this early International-Style house is generally recognized as the earliest Modernist residence in the area. | https://npgallery.nps.gov/GetAsset/49ef240e-ed2d-445c-b27d-5af43a35d4ad | new
+Bon Air Flats | @39.1419,-84.4937 | Built circa 1907 by Clarence E. Schaffner to designs by J. G. Steinkamp & Brother, this Beaux Arts building held six apartments when built. | https://npgallery.nps.gov/GetAsset/e526be4a-293c-4f28-be8c-043e2bc80380
+The South Crescent Arms | @39.1507,-84.4865 | Completed in 1951 to designs by George H. Godley for the Fabe family, this apartment building of 127 original units is an amalgam of modern stylistic influences. | https://npgallery.nps.gov/GetAsset/385d6d4d-fb68-4923-921c-61ba1eaa459c | new
+La Ventura Apartments | @39.1502,-84.49 | Designed in 1928 by S.S. Godley and his son George Godley in the Mediterranean style, La Ventura reflects the transformation from a neighborhood of large estates to multifamily housing. | https://www.wvxu.org/history/2023-02-15/avondales-la-ventura-apartment-building-granted-local-historic-landmark-status
+Robert F. Schulkers House | @39.1421,-84.4257 | This house bears the name of Robert F. Schulkers (1890-1972), author of the eleven Seckatary Hawkins children's novels of 1921 to 1932, many of which appeared first in serialized form in The Cincinnati Enquirer. | https://mdwiki.org/wiki/Seckatary_Hawkins | new
+Frederick and Harriet Rauh House | @39.2493,-84.4883 | Built in 1938 for insurance agent Frederick Rauh and his wife, Harriet Frank Rauh, this crowning residential achievement of architect John Becker is one of the first International Style Modernist homes in Ohio. | https://docomomo-us.org/register/rauh-residence
+Main Theatre | @39.2312,-84.5483 | Showing films since 1915, this Mount Healthy theater, run by Peter Blum, closed its doors in May of 1971. | https://www.nps.gov/places/main-theatre.htm
+Mater Dei Chapel | @39.0955,-84.6379 | Proposed in 1958 by campus architect L.P. Cotter and completed in 1962, this chapel at Mount St. Joseph University was decorated under Sister Augusta Zimmer, SC, a Sister of Charity. | https://msj.edu/news/2024/03/mount-st-joseph-university-mater-dei-chapel-national-register-historic-places.html | new
+St. Aloysius Orphanage | @39.1714,-84.4692 | Founded in 1837 by Fr. John Henni to care for German-speaking Catholic children left abandoned during cholera epidemics, St. Aloysius Orphanage eventually settled here in Bond Hill. | https://remarkableohio.org/marker/82-31-st-aloysius-orphanage/
